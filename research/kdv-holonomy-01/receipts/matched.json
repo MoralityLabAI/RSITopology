@@ -1,0 +1,443 @@
+[
+  {
+    "case": "centered_pole",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 512,
+    "error": 3.15409781954724e-05
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 0.0
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 256,
+    "error": 6.0560812245566436e-05
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 4096,
+    "error": 4.928314377030238e-07
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 0.0
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 2048,
+    "error": 9.462368810848236e-07
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 0.0
+  },
+  {
+    "case": "centered_pole",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 512,
+    "error": 4.9123923455854554e-05
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 4.440892098500626e-16
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 256,
+    "error": 8.451347872211454e-05
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 4096,
+    "error": 7.675697903910023e-07
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 4.440892098500626e-16
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 4096,
+    "error": 3.3010882006480976e-07
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 4.440892098500626e-16
+  },
+  {
+    "case": "offset_pole",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 256,
+    "error": 2.6699414113094246e-05
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 8,
+    "error": 1.71089057687139e-05
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 256,
+    "error": 3.122241278828814e-05
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 2048,
+    "error": 4.171922731829621e-07
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 1.4574278270537795e-10
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 2048,
+    "error": 4.878726062952407e-07
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 1.4574278270537795e-10
+  },
+  {
+    "case": "no_pole_inside",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "cubic",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 512,
+    "error": 3.082787247363036e-05
+  },
+  {
+    "case": "cubic",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 1.1382600560453647e-07
+  },
+  {
+    "case": "cubic",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 256,
+    "error": 6.264746118993443e-05
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 4096,
+    "error": 4.816945894690182e-07
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 1.1382600560453647e-07
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 2048,
+    "error": 9.789265781212423e-07
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 5.6719250516067635e-14
+  },
+  {
+    "case": "cubic",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "kp",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 512,
+    "error": 5.6810482924265145e-05
+  },
+  {
+    "case": "kp",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 3.7777612221499166e-14
+  },
+  {
+    "case": "kp",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 512,
+    "error": 3.283797872075075e-05
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 4096,
+    "error": 8.876887791927522e-07
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 3.7777612221499166e-14
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 4096,
+    "error": 5.130908608777252e-07
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 3.7777612221499166e-14
+  },
+  {
+    "case": "kp",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": null,
+    "error": null
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 64,
+    "error": 3.906316325965427e-05
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 8,
+    "error": 1.0591678105205795e-05
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 8,
+    "error": 9.346537426280815e-08
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 512,
+    "error": 6.171369433257223e-07
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 6.794961331697007e-07
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 8,
+    "error": 9.346537426280815e-08
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": 4096,
+    "error": 9.644427471954756e-09
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 32,
+    "error": 3.2380340069896463e-13
+  },
+  {
+    "case": "cubic_close",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": 32,
+    "error": 6.4440518410424e-09
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 0.0001,
+    "method": "centered",
+    "nodes": 8,
+    "error": 5.461369157359419e-06
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 0.0001,
+    "method": "fourier",
+    "nodes": 8,
+    "error": 7.13768251628114e-08
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 0.0001,
+    "method": "polar",
+    "nodes": 8,
+    "error": 1.0031717453940558e-07
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-06,
+    "method": "centered",
+    "nodes": 64,
+    "error": 9.870626739685695e-07
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-06,
+    "method": "fourier",
+    "nodes": 8,
+    "error": 7.13768251628114e-08
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-06,
+    "method": "polar",
+    "nodes": 8,
+    "error": 1.0031717453940558e-07
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-08,
+    "method": "centered",
+    "nodes": 1024,
+    "error": 3.8940376129503144e-09
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-08,
+    "method": "fourier",
+    "nodes": 16,
+    "error": 2.900352295471786e-11
+  },
+  {
+    "case": "kp_close",
+    "tolerance": 1e-08,
+    "method": "polar",
+    "nodes": 32,
+    "error": 6.6692555817161e-09
+  }
+]

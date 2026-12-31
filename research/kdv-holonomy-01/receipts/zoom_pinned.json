@@ -1,0 +1,215 @@
+{
+  "pin": "1490351216907dcced264e1ab088b263fe8ff270",
+  "rows": [
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 1,
+      "beta_1": 1,
+      "error": 2.3254550730481364e-14
+    },
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 2,
+      "beta_1": 1,
+      "error": 2.643112777585551e-14
+    },
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 3,
+      "beta_1": 1,
+      "error": 3.721123933178655e-14
+    },
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 5,
+      "beta_1": 1,
+      "error": 1.2487034445242954e-13
+    },
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 8,
+      "beta_1": 1,
+      "error": 1.4171003200969214e-13
+    },
+    {
+      "m": 2,
+      "sheet": 0,
+      "scale_exponent": 12,
+      "beta_1": 1,
+      "error": 7.071386369395694e-14
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 1,
+      "beta_1": 1,
+      "error": 2.3247149074783418e-14
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 2,
+      "beta_1": 1,
+      "error": 3.7239874425371374e-14
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 3,
+      "beta_1": 1,
+      "error": 2.635784461874821e-14
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 5,
+      "beta_1": 1,
+      "error": 1.2380360596955763e-13
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 8,
+      "beta_1": 1,
+      "error": 1.3467526985698534e-13
+    },
+    {
+      "m": 2,
+      "sheet": 1,
+      "scale_exponent": 12,
+      "beta_1": 1,
+      "error": 6.569153103053432e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 1,
+      "beta_1": 1,
+      "error": 2.0313151678513813e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 2,
+      "beta_1": 1,
+      "error": 1.9650302006269147e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 3,
+      "beta_1": 1,
+      "error": 1.7051749597488176e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 5,
+      "beta_1": 1,
+      "error": 1.534674763979188e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 8,
+      "beta_1": 1,
+      "error": 1.4399469297443874e-14
+    },
+    {
+      "m": 3,
+      "sheet": 0,
+      "scale_exponent": 12,
+      "beta_1": 1,
+      "error": 1.2364183279194382e-14
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 1,
+      "beta_1": 1,
+      "error": 4.627175932414941e-15
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 2,
+      "beta_1": 1,
+      "error": 9.961071917307749e-16
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 3,
+      "beta_1": 1,
+      "error": 1.6411406321758284e-15
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 5,
+      "beta_1": 1,
+      "error": 1.3015267749508177e-15
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 8,
+      "beta_1": 1,
+      "error": 4.02313021442051e-15
+    },
+    {
+      "m": 3,
+      "sheet": 1,
+      "scale_exponent": 12,
+      "beta_1": 1,
+      "error": 1.6434047486439897e-15
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 1,
+      "beta_1": 1,
+      "error": 1.9622697614941672e-14
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 2,
+      "beta_1": 1,
+      "error": 1.8863345829967177e-14
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 3,
+      "beta_1": 1,
+      "error": 1.4982900097430558e-14
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 5,
+      "beta_1": 1,
+      "error": 2.1495029865645295e-14
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 8,
+      "beta_1": 1,
+      "error": 1.9712197369786824e-14
+    },
+    {
+      "m": 3,
+      "sheet": 2,
+      "scale_exponent": 12,
+      "beta_1": 1,
+      "error": 1.3408994683594106e-14
+    }
+  ]
+}

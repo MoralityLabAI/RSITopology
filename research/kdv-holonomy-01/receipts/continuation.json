@@ -1,0 +1,393 @@
+{
+  "pde": [
+    {
+      "case": "stationary",
+      "scale": "1",
+      "eighths": 0,
+      "absolute": 1.2446030555722283e-60,
+      "scaled": 5.813376789167232e-62
+    },
+    {
+      "case": "stationary",
+      "scale": "1",
+      "eighths": 1,
+      "absolute": 1.2446030555722283e-60,
+      "scaled": 4.3137344028353635e-62
+    },
+    {
+      "case": "stationary",
+      "scale": "1",
+      "eighths": 3,
+      "absolute": 3.111507638930571e-61,
+      "scaled": 1.0110616959751646e-63
+    },
+    {
+      "case": "stationary",
+      "scale": "0.001",
+      "eighths": 0,
+      "absolute": 0.0,
+      "scaled": 0.0
+    },
+    {
+      "case": "stationary",
+      "scale": "0.001",
+      "eighths": 1,
+      "absolute": 1.401298464324817e-45,
+      "scaled": 4.856833162296158e-62
+    },
+    {
+      "case": "stationary",
+      "scale": "0.001",
+      "eighths": 3,
+      "absolute": 7.006492321624085e-46,
+      "scaled": 2.2767085386211667e-63
+    },
+    {
+      "case": "cubic",
+      "scale": "1",
+      "eighths": 0,
+      "absolute": 6.770640622312922e-58,
+      "scaled": 3.56085626420456e-62
+    },
+    {
+      "case": "cubic",
+      "scale": "1",
+      "eighths": 1,
+      "absolute": 8.734808325561684e-58,
+      "scaled": 4.678730903757057e-62
+    },
+    {
+      "case": "cubic",
+      "scale": "1",
+      "eighths": 3,
+      "absolute": 2.4225999460894153e-58,
+      "scaled": 1.2991667550349257e-62
+    },
+    {
+      "case": "cubic",
+      "scale": "0.001",
+      "eighths": 0,
+      "absolute": 9.865141188846712e-43,
+      "scaled": 5.188334717367855e-62
+    },
+    {
+      "case": "cubic",
+      "scale": "0.001",
+      "eighths": 1,
+      "absolute": 6.9648903786553606e-43,
+      "scaled": 3.7306883724663256e-62
+    },
+    {
+      "case": "cubic",
+      "scale": "0.001",
+      "eighths": 3,
+      "absolute": 6.2778171201751805e-43,
+      "scaled": 3.366602608031126e-62
+    },
+    {
+      "case": "kp",
+      "scale": "1",
+      "eighths": 0,
+      "absolute": 2.5489470578119236e-57,
+      "scaled": 8.391733598533752e-63
+    },
+    {
+      "case": "kp",
+      "scale": "1",
+      "eighths": 1,
+      "absolute": 9.029946278633046e-57,
+      "scaled": 2.9908688115233334e-62
+    },
+    {
+      "case": "kp",
+      "scale": "1",
+      "eighths": 3,
+      "absolute": 1.0394214021633636e-56,
+      "scaled": 3.4422120162788836e-62
+    },
+    {
+      "case": "kp",
+      "scale": "0.001",
+      "eighths": 0,
+      "absolute": 1.2053408870736347e-38,
+      "scaled": 4.5419399940900045e-62
+    },
+    {
+      "case": "kp",
+      "scale": "0.001",
+      "eighths": 1,
+      "absolute": 2.4890405579674623e-38,
+      "scaled": 9.443915241471807e-62
+    },
+    {
+      "case": "kp",
+      "scale": "0.001",
+      "eighths": 3,
+      "absolute": 1.478404236568713e-38,
+      "scaled": 5.608410104171546e-62
+    }
+  ],
+  "sheets": [
+    {
+      "degree": 2,
+      "steps": 96,
+      "max_error": 8.252325904466732e-16,
+      "permutation": [
+        1,
+        0
+      ]
+    },
+    {
+      "degree": 3,
+      "steps": 96,
+      "max_error": 1.6658548726907662e-15,
+      "permutation": [
+        1,
+        2,
+        0
+      ]
+    }
+  ],
+  "integrals": [
+    {
+      "family": "residue",
+      "scale": 1.0,
+      "joint": false,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 110,
+      "error": 1.3514279898186188e-12,
+      "identity_distance": 1.4142135623720595,
+      "phases": [
+        -1.5707963267935503,
+        1.5707963267935503
+      ]
+    },
+    {
+      "family": "stationary",
+      "scale": 1.0,
+      "joint": false,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 626,
+      "error": 3.5557207350144965e-12,
+      "identity_distance": 3.5557207350144965e-12,
+      "phases": [
+        -7.898126597183652e-13,
+        9.519605776811517e-13
+      ]
+    },
+    {
+      "family": "stationary",
+      "scale": 1.0,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 746,
+      "error": 1.0022912763207337e-12,
+      "identity_distance": 1.0022912763207337e-12,
+      "phases": [
+        -2.429167977880555e-13,
+        1.2736677491185298e-13
+      ]
+    },
+    {
+      "family": "stationary",
+      "scale": 1.0,
+      "joint": false,
+      "winding": -1,
+      "radius": 0.48,
+      "tol": 1e-11,
+      "evaluations": 626,
+      "error": 1.907459156205554e-12,
+      "identity_distance": 1.907459156205554e-12,
+      "phases": [
+        -8.343750525714841e-13,
+        3.5071945347910427e-13
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 1.0,
+      "joint": false,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 626,
+      "error": 2.1188483326549744e-12,
+      "identity_distance": 2.1188483326549744e-12,
+      "phases": [
+        -3.138600490615111e-13,
+        8.218152479170994e-13
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 1.0,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 806,
+      "error": 5.66661619249862e-12,
+      "identity_distance": 5.66661619249862e-12,
+      "phases": [
+        -2.2269963650957473e-12,
+        -1.5252416348109433e-12
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 1.0,
+      "joint": false,
+      "winding": -1,
+      "radius": 0.48,
+      "tol": 1e-11,
+      "evaluations": 698,
+      "error": 2.0190688806250115e-12,
+      "identity_distance": 2.0190688806250115e-12,
+      "phases": [
+        -1.1051464805685809e-12,
+        5.528910662632581e-14
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-07,
+      "evaluations": 302,
+      "error": 1.65781492448195e-07,
+      "identity_distance": 1.65781492448195e-07,
+      "phases": [
+        -3.643143960251367e-08,
+        -1.6237205561578176e-08
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 782,
+      "error": 5.1692032850390756e-12,
+      "identity_distance": 5.1692032850390756e-12,
+      "phases": [
+        -2.4404922527304375e-12,
+        -1.474950445996223e-12
+      ]
+    },
+    {
+      "family": "cubic",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-13,
+      "evaluations": 1358,
+      "error": 4.523413607221289e-14,
+      "identity_distance": 4.523413607221289e-14,
+      "phases": [
+        -2.087219286295306e-14,
+        -1.4471144551761483e-14
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 1.0,
+      "joint": false,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 614,
+      "error": 7.053375683786342e-12,
+      "identity_distance": 7.053375683786342e-12,
+      "phases": [
+        -1.2712053631957742e-13,
+        5.862754726140459e-12
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 1.0,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 698,
+      "error": 1.2456037558619497e-11,
+      "identity_distance": 1.2456037558619497e-11,
+      "phases": [
+        -1.0614537027102004e-11,
+        1.2345680033833422e-13
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 1.0,
+      "joint": false,
+      "winding": -1,
+      "radius": 0.48,
+      "tol": 1e-11,
+      "evaluations": 710,
+      "error": 2.800417704462045e-12,
+      "identity_distance": 2.800417704462045e-12,
+      "phases": [
+        -2.7813307212916445e-12,
+        2.1471713296231943e-13
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-07,
+      "evaluations": 278,
+      "error": 6.383392285556655e-08,
+      "identity_distance": 6.383392285556655e-08,
+      "phases": [
+        -2.9107417241755334e-08,
+        1.6703738342361954e-09
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-11,
+      "evaluations": 722,
+      "error": 9.89019393373538e-12,
+      "identity_distance": 9.89019393373538e-12,
+      "phases": [
+        -3.1528668564846342e-12,
+        3.5316194413375525e-13
+      ]
+    },
+    {
+      "family": "kp",
+      "scale": 0.001,
+      "joint": true,
+      "winding": 1,
+      "radius": 0.35,
+      "tol": 1e-13,
+      "evaluations": 1262,
+      "error": 1.4157910018776042e-11,
+      "identity_distance": 1.4157910018776042e-11,
+      "phases": [
+        -1.7042478539592098e-12,
+        -3.9245060577154843e-14
+      ]
+    }
+  ]
+}

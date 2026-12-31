@@ -1,0 +1,1610 @@
+{
+  "centered_pole": {
+    "config": {
+      "family": "stationary",
+      "scale": "1",
+      "radius": ".5",
+      "center": "0",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.5,
+    "truth": {
+      "phase": "-1.2566370614359172953850573533118",
+      "nodes": 64,
+      "digits": 53,
+      "mesh_delta": 9.4039548065783e-38,
+      "precision_delta": 1.4030610566761018e-37
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999999,
+        "retention": 0.9062741699796952,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9756414504036113,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 1.3198106851935897e-15,
+        "eigenphases": [
+          -1.241023683728888,
+          1.241023683728888
+        ],
+        "det_real": 0.9999999999999999,
+        "loss": 0.6761720692650116,
+        "error": {
+          "centered": 0.032048706131906336,
+          "fourier": 0.0,
+          "polar": 0.015613219116214319
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9938512897290334,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 1.1410373507695723e-15,
+        "eigenphases": [
+          -1.2527543991636159,
+          1.2527543991636159
+        ],
+        "det_real": 0.9999999999999992,
+        "loss": 0.6872927128710931,
+        "error": {
+          "centered": 0.00805897872388711,
+          "fourier": 0.0,
+          "polar": 0.0038826598334941024
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9984591125351022,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.9883106309113138e-14,
+        "eigenphases": [
+          -1.2556676856306888,
+          1.2556676856306888
+        ],
+        "det_real": 1.00000000000001,
+        "loss": 0.6900612197831315,
+        "error": {
+          "centered": 0.0020176648752973057,
+          "fourier": 0.0,
+          "polar": 0.0009693757672740431
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9996145459856541,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 2.3209895999901632e-15,
+        "eigenphases": [
+          -1.256394798048755,
+          1.256394798048755
+        ],
+        "det_real": 1.0000000000000007,
+        "loss": 0.6907526085226289,
+        "error": {
+          "centered": 0.0005045986486628129,
+          "fourier": 0.0,
+          "polar": 0.00024226338656950023
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999036219827845,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 6.107094717427539e-14,
+        "eigenphases": [
+          -1.256576500623661,
+          1.256576500623661
+        ],
+        "det_real": 0.9999999999999625,
+        "loss": 0.6909254094366424,
+        "error": {
+          "centered": 0.00012616106272420676,
+          "fourier": 0.0,
+          "polar": 6.0560812245566436e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999759045885257,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 4.63634580711843e-14,
+        "eigenphases": [
+          -1.2566219215475019,
+          1.2566219215475019
+        ],
+        "det_real": 1.0000000000000424,
+        "loss": 0.6909686067709291,
+        "error": {
+          "centered": 3.15409781954724e-05,
+          "fourier": 0.0,
+          "polar": 1.5139888416573512e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999939760904315,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 4.6223063379163206e-14,
+        "eigenphases": [
+          -1.25663327648348,
+          1.25663327648348
+        ],
+        "det_real": 0.999999999999958,
+        "loss": 0.6909794059235931,
+        "error": {
+          "centered": 7.885289081015038e-06,
+          "fourier": 0.0,
+          "polar": 3.784952439017691e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999984940190635,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 1.6882618773998966e-13,
+        "eigenphases": [
+          -1.2566361151990364,
+          1.2566361151990364
+        ],
+        "det_real": 1.0000000000001656,
+        "loss": 0.6909821057004137,
+        "error": {
+          "centered": 1.9713250536257844e-06,
+          "fourier": 0.0,
+          "polar": 9.462368810848236e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999996235045435,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 3.20784542454906e-13,
+        "eigenphases": [
+          -1.256636824876776,
+          1.256636824876776
+        ],
+        "det_real": 1.0000000000003166,
+        "loss": 0.6909827806438995,
+        "error": {
+          "centered": 4.928314377030238e-07,
+          "fourier": 7.021666937153402e-16,
+          "polar": 2.365591434047384e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999999058761215,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 2.5317995737734086e-13,
+        "eigenphases": [
+          -1.2566370022961404,
+          1.2566370022961404
+        ],
+        "det_real": 1.0000000000002487,
+        "loss": 0.6909829493797446,
+        "error": {
+          "centered": 1.2320786925416727e-07,
+          "fourier": 9.155133597044475e-16,
+          "polar": 5.9139781098878595e-08
+        }
+      }
+    ]
+  },
+  "offset_pole": {
+    "config": {
+      "family": "stationary",
+      "scale": "1",
+      "radius": ".8",
+      "center": ".65",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.15000000000000002,
+    "truth": {
+      "phase": "-1.7613778997781765707215417342695",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 1.4341031080031908e-36,
+      "precision_delta": 6.799196751375347e-38
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.7237200348593597,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.913503519839565,
+        "edge_max_condition": 1.0000000000000002,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.9769266000534698,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 1.9754719976903152e-15,
+        "eigenphases": [
+          -1.7559462175217584,
+          1.7559462175217584
+        ],
+        "det_real": 1.0000000000000009,
+        "loss": 1.1840938644901708,
+        "error": {
+          "centered": 0.012539723083286831,
+          "fourier": 4.440892098500626e-16,
+          "polar": 0.005431675579260001
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.994133454628034,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.3484150096726488e-15,
+        "eigenphases": [
+          -1.7600243288935797,
+          1.7600243288935797
+        ],
+        "det_real": 1.0000000000000013,
+        "loss": 1.1881007335650775,
+        "error": {
+          "centered": 0.0031417066695915183,
+          "fourier": 4.440892098500626e-16,
+          "polar": 0.0013535707812664982
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9985270968984535,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.787286745116309e-15,
+        "eigenphases": [
+          -1.761039778140555,
+          1.761039778140555
+        ],
+        "det_real": 0.9999999999999999,
+        "loss": 1.1890979596299234,
+        "error": {
+          "centered": 0.0007858503566683483,
+          "fourier": 0.0,
+          "polar": 0.0003381216360119118
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9996313804830899,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 8.462766733559381e-15,
+        "eigenphases": [
+          -1.7612933862994304,
+          1.7612933862994304
+        ],
+        "det_real": 0.9999999999999946,
+        "loss": 1.1893469861644492,
+        "error": {
+          "centered": 0.00019648907274406023,
+          "fourier": 0.0,
+          "polar": 8.451347872211454e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999078204794177,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 5.8588926357087185e-15,
+        "eigenphases": [
+          -1.7613567724664685,
+          1.7613567724664685
+        ],
+        "det_real": 1.000000000000005,
+        "loss": 1.1894092253104993,
+        "error": {
+          "centered": 4.9123923455854554e-05,
+          "fourier": 4.440892098500626e-16,
+          "polar": 2.1127311709057538e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999769535792612,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.2025124766664567e-14,
+        "eigenphases": [
+          -1.761372618016371,
+          1.761372618016371
+        ],
+        "det_real": 1.0000000000000056,
+        "loss": 1.1894247840042136,
+        "error": {
+          "centered": 1.2281084318537405e-05,
+          "fourier": 0.0,
+          "polar": 5.281761806135142e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999942382985203,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 8.081239062733572e-15,
+        "eigenphases": [
+          -1.7613765793418583,
+          1.7613765793418583
+        ],
+        "det_real": 0.9999999999999978,
+        "loss": 1.1894286736093445,
+        "error": {
+          "centered": 3.0702775453121577e-06,
+          "fourier": 0.0,
+          "polar": 1.320436318511572e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999985595686114,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 5.4678918945656305e-15,
+        "eigenphases": [
+          -1.76137756966936,
+          1.76137756966936
+        ],
+        "det_real": 0.9999999999999996,
+        "loss": 1.189429646006363,
+        "error": {
+          "centered": 7.675697903910023e-07,
+          "fourier": 7.021666937153402e-16,
+          "polar": 3.3010882006480976e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999996398917763,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.4323067478873472e-13,
+        "eigenphases": [
+          -1.761377817250995,
+          1.761377817250995
+        ],
+        "det_real": 1.0000000000000067,
+        "loss": 1.189429889105353,
+        "error": {
+          "centered": 1.918924723749548e-07,
+          "fourier": 7.021666937153402e-16,
+          "polar": 8.25271897536013e-08
+        }
+      }
+    ]
+  },
+  "no_pole_inside": {
+    "config": {
+      "family": "stationary",
+      "scale": "1",
+      "radius": ".5",
+      "center": "1.25",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.75,
+    "truth": {
+      "phase": "-0.25805973237170664778742095803122",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 5.877471754111438e-39,
+      "precision_delta": 6.5204099862738e-40
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999999,
+        "retention": 0.9514025578037689,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 3.33088605451433e-16,
+        "eigenphases": [
+          -0.22758752617119166,
+          0.22758752617119166
+        ],
+        "det_real": 1.0,
+        "loss": 0.025786449101460662,
+        "error": {
+          "centered": 0.026423780543610567,
+          "fourier": 1.71089057687139e-05,
+          "polar": 0.030471027250444142
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.9853053774865463,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 7.8598478905874165e-16,
+        "eigenphases": [
+          -0.25016143395543455,
+          0.25016143395543455
+        ],
+        "det_real": 0.9999999999999997,
+        "loss": 0.031127530314289942,
+        "error": {
+          "centered": 0.006776250009818507,
+          "fourier": 1.4574278270537795e-10,
+          "polar": 0.00789827788626784
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9961244002761521,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 6.242229393991378e-16,
+        "eigenphases": [
+          -0.25606736470922836,
+          0.25606736470922836
+        ],
+        "det_real": 1.0000000000000004,
+        "loss": 0.032606493321125196,
+        "error": {
+          "centered": 0.0017051162623650717,
+          "fourier": 0.0,
+          "polar": 0.0019923673329464322
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.999017616378984,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 9.183188817370156e-16,
+        "eigenphases": [
+          -0.25756052329125384,
+          0.25756052329125384
+        ],
+        "det_real": 0.9999999999999993,
+        "loss": 0.032985755983376386,
+        "error": {
+          "centered": 0.00042697337136015354,
+          "fourier": 5.551115123125783e-17,
+          "polar": 0.0004992090752688056
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9997535469216402,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 2.0109399097068336e-15,
+        "eigenphases": [
+          -0.257934860200645,
+          0.257934860200645
+        ],
+        "det_real": 1.0000000000000013,
+        "loss": 0.03308117569391489,
+        "error": {
+          "centered": 0.0001067867910229465,
+          "fourier": 5.551115123125783e-17,
+          "polar": 0.00012487217098007048
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.999938332927358,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 4.503643545657352e-15,
+        "eigenphases": [
+          -0.2580285099589163,
+          0.2580285099589163
+        ],
+        "det_real": 1.0000000000000029,
+        "loss": 0.03310506851461725,
+        "error": {
+          "centered": 2.6699414113094246e-05,
+          "fourier": 0.0,
+          "polar": 3.122241278828814e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999845798655433,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 1.1414405675352531e-14,
+        "eigenphases": [
+          -0.25805192649536296,
+          0.25805192649536296
+        ],
+        "det_real": 1.0000000000000056,
+        "loss": 0.03311104409030308,
+        "error": {
+          "centered": 6.675023313741371e-06,
+          "fourier": 0.0,
+          "polar": 7.80587634264495e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999961447559358,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 7.166740679703402e-15,
+        "eigenphases": [
+          -0.2580577808855478,
+          0.2580577808855478
+        ],
+        "det_real": 0.9999999999999943,
+        "loss": 0.03311253813242154,
+        "error": {
+          "centered": 1.6687664401997632e-06,
+          "fourier": 5.551115123125783e-17,
+          "polar": 1.9514861584759472e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999990361758302,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.879098714267336e-14,
+        "eigenphases": [
+          -0.25805924449910017,
+          0.25805924449910017
+        ],
+        "det_real": 1.00000000000001,
+        "loss": 0.03311291165220509,
+        "error": {
+          "centered": 4.171922731829621e-07,
+          "fourier": 0.0,
+          "polar": 4.878726062952407e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999997590431352,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.8105336515956254e-13,
+        "eigenphases": [
+          -0.2580596104034871,
+          0.2580596104034871
+        ],
+        "det_real": 1.0000000000000915,
+        "loss": 0.03311300503269188,
+        "error": {
+          "centered": 1.0429810978454024e-07,
+          "fourier": 0.0,
+          "polar": 1.219682185892659e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999999397607324,
+        "edge_max_condition": 1.0000000000000013,
+        "status": "admitted",
+        "unitary_error": 7.29257044746211e-13,
+        "eigenphases": [
+          -0.25805970187964605,
+          0.25805970187964605
+        ],
+        "det_real": 1.0000000000003728,
+        "loss": 0.03311302837772356,
+        "error": {
+          "centered": 2.607452972844196e-08,
+          "fourier": 2.220446049250313e-16,
+          "polar": 3.0492058220422336e-08
+        }
+      }
+    ]
+  },
+  "cubic": {
+    "config": {
+      "family": "cubic",
+      "scale": "1",
+      "radius": "0.35",
+      "center": "1",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.35,
+    "truth": {
+      "phase": "-0.70161128989068853167614401358718",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 2.0182685609553416e-27,
+      "precision_delta": 6.576976977167878e-39
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.913501651560782,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9756062951411449,
+        "edge_max_condition": 1.0000000000000002,
+        "status": "admitted",
+        "unitary_error": 3.8649851281884436e-16,
+        "eigenphases": [
+          -0.6858193729047629,
+          0.6858193729047629
+        ],
+        "det_real": 1.0000000000000002,
+        "loss": 0.2260996079348675,
+        "error": {
+          "centered": 0.030952634075051465,
+          "fourier": 1.1382600560453647e-07,
+          "polar": 0.01579175289220479
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9935208036125298,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 1.6717827207576214e-15,
+        "eigenphases": [
+          -0.6976174412006277,
+          0.6976174412006277
+        ],
+        "det_real": 0.9999999999999994,
+        "loss": 0.23362509849358926,
+        "error": {
+          "centered": 0.007853434695572249,
+          "fourier": 5.6719250516067635e-14,
+          "polar": 0.003993846035678271
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.998369094230848,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.0567594179632445e-15,
+        "eigenphases": [
+          -0.7006098646088289,
+          0.7006098646088289
+        ],
+        "det_real": 1.0000000000000004,
+        "loss": 0.23555084049470898,
+        "error": {
+          "centered": 0.001970603738090231,
+          "fourier": 0.0,
+          "polar": 0.0010014252400148025
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9995902413426646,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 1.776361023837431e-15,
+        "eigenphases": [
+          -0.7013607468285542,
+          0.7013607468285542
+        ],
+        "det_real": 1.0000000000000016,
+        "loss": 0.2360351377227885,
+        "error": {
+          "centered": 0.000493104255999301,
+          "fourier": 4.002966042486721e-16,
+          "polar": 0.0002505430614788571
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.999897429902737,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.4920965383123145e-15,
+        "eigenphases": [
+          -0.7015486424294887,
+          0.7015486424294887
+        ],
+        "det_real": 1.0,
+        "loss": 0.23615639231880547,
+        "error": {
+          "centered": 0.00012330440433037685,
+          "fourier": 1.5700924586837752e-16,
+          "polar": 6.264746118993443e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.99997434932772,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 2.8567863128887793e-15,
+        "eigenphases": [
+          -0.7015956272940291,
+          0.7015956272940291
+        ],
+        "det_real": 0.9999999999999979,
+        "loss": 0.23618671725839235,
+        "error": {
+          "centered": 3.082787247363036e-05,
+          "fourier": 0.0,
+          "polar": 1.566259665972968e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999935868355285,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 6.583664078399711e-15,
+        "eigenphases": [
+          -0.7016073741958099,
+          0.7016073741958099
+        ],
+        "det_real": 0.9999999999999982,
+        "loss": 0.23619429919930401,
+        "error": {
+          "centered": 7.70707883239629e-06,
+          "fourier": 1.5700924586837752e-16,
+          "polar": 3.9156948796515185e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.999998396679827,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 3.5778657025848184e-14,
+        "eigenphases": [
+          -0.7016103109641133,
+          0.7016103109641133
+        ],
+        "det_real": 1.000000000000019,
+        "loss": 0.23619619472865505,
+        "error": {
+          "centered": 1.926776627605981e-06,
+          "fourier": 4.002966042486721e-16,
+          "polar": 9.789265781212423e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999995991683981,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 5.222041700230111e-14,
+        "eigenphases": [
+          -0.7016110451588662,
+          0.7016110451588662
+        ],
+        "det_real": 1.0000000000000278,
+        "loss": 0.23619666861374877,
+        "error": {
+          "centered": 4.816945894690182e-07,
+          "fourier": 0.0,
+          "polar": 2.4473182265389767e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999998997920344,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 8.507495342441789e-14,
+        "eigenphases": [
+          -0.7016112287077192,
+          0.7016112287077192
+        ],
+        "det_real": 1.0000000000000553,
+        "loss": 0.2361967870851831,
+        "error": {
+          "centered": 1.2042367462896855e-07,
+          "fourier": 4.710277376051325e-16,
+          "polar": 6.118297226652263e-08
+        }
+      }
+    ]
+  },
+  "kp": {
+    "config": {
+      "family": "kp",
+      "scale": "1",
+      "radius": "0.35",
+      "center": "1",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.35,
+    "truth": {
+      "phase": "-1.0186349741509852031291260171842",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 8.3574816060356e-29,
+      "precision_delta": 8.406885094916659e-38
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.7468741923436037,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999997,
+        "retention": 0.9122327921038079,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "broken_cycle"
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9757293382140171,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 2.186005820781954e-15,
+        "eigenphases": [
+          -1.0102178011423604,
+          1.0102178011423604
+        ],
+        "det_real": 0.9999999999999991,
+        "loss": 0.4683237321823597,
+        "error": {
+          "centered": 0.014437907418990691,
+          "fourier": 3.7777612221499166e-14,
+          "polar": 0.008417148160871113
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9937672566870979,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 2.400652237306754e-15,
+        "eigenphases": [
+          -1.0165326758117235,
+          1.0165326758117235
+        ],
+        "det_real": 1.0000000000000013,
+        "loss": 0.4736826659506609,
+        "error": {
+          "centered": 0.003629328709287856,
+          "fourier": 0.0,
+          "polar": 0.002102297952118713
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9984311483739812,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 4.218988572165338e-15,
+        "eigenphases": [
+          -1.0181095266013813,
+          1.0181095266013813
+        ],
+        "det_real": 1.0000000000000013,
+        "loss": 0.4750240973854325,
+        "error": {
+          "centered": 0.000908577992786643,
+          "fourier": 2.482534153247273e-16,
+          "polar": 0.0005254475435590016
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9996071148430907,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 3.6061546465167464e-15,
+        "eigenphases": [
+          -1.018503620239773,
+          1.018503620239773
+        ],
+        "det_real": 0.9999999999999991,
+        "loss": 0.4753595579745775,
+        "error": {
+          "centered": 0.0002272224410286184,
+          "fourier": 2.482534153247273e-16,
+          "polar": 0.00013135391111862736
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999017366062433,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 6.627731847440362e-15,
+        "eigenphases": [
+          -1.0186021361722624,
+          1.0186021361722624
+        ],
+        "det_real": 1.000000000000003,
+        "loss": 0.47544342948960117,
+        "error": {
+          "centered": 5.6810482924265145e-05,
+          "fourier": 4.965068306494546e-16,
+          "polar": 3.283797872075075e-05
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999754315186355,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.431412932826189e-14,
+        "eigenphases": [
+          -1.0186267646875087,
+          1.0186267646875087
+        ],
+        "det_real": 1.0000000000000062,
+        "loss": 0.47546439776551674,
+        "error": {
+          "centered": 1.4202925292407265e-05,
+          "fourier": 4.965068306494546e-16,
+          "polar": 8.209463479269272e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.999993857715079,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 3.870380587436724e-15,
+        "eigenphases": [
+          -1.0186329217870653,
+          1.0186329217870653
+        ],
+        "det_real": 1.000000000000002,
+        "loss": 0.47546963985930335,
+        "error": {
+          "centered": 3.5507503588956807e-06,
+          "fourier": 2.482534153247273e-16,
+          "polar": 2.0523639205611394e-06
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999984644184827,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.6781229489901752e-14,
+        "eigenphases": [
+          -1.0186344610601255,
+          1.0186344610601255
+        ],
+        "det_real": 1.0000000000000127,
+        "loss": 0.47547095038429643,
+        "error": {
+          "centered": 8.876887791927522e-07,
+          "fourier": 2.482534153247273e-16,
+          "polar": 5.130908608777252e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999996161039775,
+        "edge_max_condition": 1.0000000000000013,
+        "status": "admitted",
+        "unitary_error": 3.0200419558707895e-13,
+        "eigenphases": [
+          -1.018634845878277,
+          1.018634845878277
+        ],
+        "det_real": 1.0000000000001492,
+        "loss": 0.4754712780156073,
+        "error": {
+          "centered": 2.2192226963952053e-07,
+          "fourier": 4.965068306494546e-16,
+          "polar": 1.2827271113021015e-07
+        }
+      }
+    ]
+  },
+  "cubic_close": {
+    "config": {
+      "family": "cubic",
+      "scale": "0.001",
+      "radius": "0.35",
+      "center": "1",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.00035,
+    "truth": {
+      "phase": "-0.00000079116853537462833403840225453531",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 1.309369498553497e-26,
+      "precision_delta": 4.6810110662009526e-38
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999999,
+        "retention": 0.9999998881184475,
+        "edge_max_condition": 1.0000000000000002,
+        "status": "admitted",
+        "unitary_error": 5.707321319305201e-16,
+        "eigenphases": [
+          -6.977031607458564e-07,
+          6.977031607458564e-07
+        ],
+        "det_real": 0.9999999999999997,
+        "loss": 2.4358293160275934e-13,
+        "error": {
+          "centered": 0.00013273355245654132,
+          "fourier": 1.0591678105205795e-05,
+          "polar": 9.346537426280815e-08
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999999682337204,
+        "edge_max_condition": 1.0000000000000004,
+        "status": "admitted",
+        "unitary_error": 1.6001263304586334e-15,
+        "eigenphases": [
+          -7.659256976434081e-07,
+          7.659256976434081e-07
+        ],
+        "det_real": 0.999999999999999,
+        "loss": 2.937650123158164e-13,
+        "error": {
+          "centered": 0.0005266001739761288,
+          "fourier": 6.794961331697007e-07,
+          "polar": 2.5242837502733404e-08
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999999914857958,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.0630655726651452e-15,
+        "eigenphases": [
+          -7.847244832826755e-07,
+          7.847244832826755e-07
+        ],
+        "det_real": 1.0,
+        "loss": 3.078648447285559e-13,
+        "error": {
+          "centered": 0.00015106760251825917,
+          "fourier": 3.2380340069896463e-13,
+          "polar": 6.4440518410424e-09
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999999978518306,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 4.918230532509323e-16,
+        "eigenphases": [
+          -7.895488430554585e-07,
+          7.895488430554585e-07
+        ],
+        "det_real": 1.0000000000000002,
+        "loss": 3.115285807098189e-13,
+        "error": {
+          "centered": 3.906316325965427e-05,
+          "fourier": 5.999894354404792e-17,
+          "polar": 1.6196923047000888e-09
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.999999999460415,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 2.3138456271792467e-15,
+        "eigenphases": [
+          -7.907630653337368e-07,
+          7.907630653337368e-07
+        ],
+        "det_real": 1.0000000000000018,
+        "loss": 3.1175062531474396e-13,
+        "error": {
+          "centered": 9.848287847757106e-06,
+          "fourier": 1.356225744705039e-16,
+          "polar": 4.0547089471581807e-10
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999998649667,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 5.1880589350133526e-15,
+        "eigenphases": [
+          -7.910671342426774e-07,
+          7.910671342426774e-07
+        ],
+        "det_real": 1.0000000000000022,
+        "loss": 3.1175062531474396e-13,
+        "error": {
+          "centered": 2.467251436413348e-06,
+          "fourier": 1.6731473570849717e-16,
+          "polar": 1.014020496318615e-10
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999662363,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 4.3310124574519585e-15,
+        "eigenphases": [
+          -7.911431828545305e-07,
+          7.911431828545305e-07
+        ],
+        "det_real": 1.0,
+        "loss": 3.128608483393691e-13,
+        "error": {
+          "centered": 6.171369433257223e-07,
+          "fourier": 1.3118740407956197e-17,
+          "polar": 2.5354326807508188e-11
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999915583,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 2.4206487404909886e-14,
+        "eigenphases": [
+          -7.911621974499808e-07,
+          7.911621974499808e-07
+        ],
+        "det_real": 1.0000000000000084,
+        "loss": 3.086420008457935e-13,
+        "error": {
+          "centered": 1.5430449679423866e-07,
+          "fourier": 3.149105444049142e-16,
+          "polar": 6.3384736941913134e-12
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999978897,
+        "edge_max_condition": 1.0000000000000013,
+        "status": "admitted",
+        "unitary_error": 7.438265650295554e-15,
+        "eigenphases": [
+          -7.911669522576418e-07,
+          7.911669522576418e-07
+        ],
+        "det_real": 1.0000000000000024,
+        "loss": 3.1175062531474396e-13,
+        "error": {
+          "centered": 3.8577390560176214e-08,
+          "fourier": 2.1017005003747327e-17,
+          "polar": 1.5847286290987715e-12
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999994713,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 2.2708174443509427e-14,
+        "eigenphases": [
+          -7.911681386142067e-07,
+          7.911681386142067e-07
+        ],
+        "det_real": 1.0000000000000127,
+        "loss": 3.0664359940146824e-13,
+        "error": {
+          "centered": 9.644427471954756e-09,
+          "fourier": 3.8312846039440743e-16,
+          "polar": 3.9826191165433006e-13
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999998668,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 7.49860767198612e-14,
+        "eigenphases": [
+          -7.911684415940555e-07,
+          7.911684415940555e-07
+        ],
+        "det_real": 1.0000000000000488,
+        "loss": 2.8843594179761567e-13,
+        "error": {
+          "centered": 2.411111380329689e-09,
+          "fourier": 6.644668539348975e-16,
+          "polar": 9.647049718664865e-14
+        }
+      }
+    ]
+  },
+  "kp_close": {
+    "config": {
+      "family": "kp",
+      "scale": "0.001",
+      "radius": "0.35",
+      "center": "1",
+      "ell": "1",
+      "time": "0"
+    },
+    "clearance": 0.00035,
+    "truth": {
+      "phase": "-0.00000082600422218497137135464416995017",
+      "nodes": 128,
+      "digits": 53,
+      "mesh_delta": 3.3755632078590797e-38,
+      "precision_delta": 1.0011547541227433e-38
+    },
+    "grid": [
+      {
+        "rank": 2,
+        "nodes": 8,
+        "support_ratio": 0.9999999999999996,
+        "retention": 0.9999998939390794,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 4.851235538301444e-16,
+        "eigenphases": [
+          -7.256870476757905e-07,
+          7.256870476757905e-07
+        ],
+        "det_real": 1.0000000000000002,
+        "loss": 2.631228568361621e-13,
+        "error": {
+          "centered": 5.461369157359419e-06,
+          "fourier": 7.13768251628114e-08,
+          "polar": 1.0031717453940558e-07
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 16,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999999719009747,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 4.948511144194744e-16,
+        "eigenphases": [
+          -7.996641022412785e-07,
+          7.996641022412785e-07
+        ],
+        "det_real": 1.0,
+        "loss": 3.197442310920451e-13,
+        "error": {
+          "centered": 1.3587391881016387e-05,
+          "fourier": 2.900352295471786e-11,
+          "polar": 2.6340120002954188e-08
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 32,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999999928305996,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 2.3356578968465113e-15,
+        "eigenphases": [
+          -8.193349667341233e-07,
+          8.193349667341233e-07
+        ],
+        "det_real": 0.9999999999999984,
+        "loss": 3.3639757646142243e-13,
+        "error": {
+          "centered": 3.832102745048518e-06,
+          "fourier": 9.335573628163271e-18,
+          "polar": 6.6692555817161e-09
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 64,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999999981998704,
+        "edge_max_condition": 1.0000000000000007,
+        "status": "admitted",
+        "unitary_error": 1.272681561787253e-15,
+        "eigenphases": [
+          -8.243315532120254e-07,
+          8.243315532120254e-07
+        ],
+        "det_real": 1.0000000000000002,
+        "loss": 3.3950620093037287e-13,
+        "error": {
+          "centered": 9.870626739685695e-07,
+          "fourier": 6.647091053578122e-18,
+          "polar": 1.672668918081401e-09
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 128,
+        "support_ratio": 0.9999999999999994,
+        "retention": 0.9999999995495092,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 1.5072089043319838e-15,
+        "eigenphases": [
+          -8.255857194828623e-07,
+          8.255857194828623e-07
+        ],
+        "det_real": 1.0000000000000002,
+        "loss": 3.4061642395499803e-13,
+        "error": {
+          "centered": 2.4861044754147876e-07,
+          "fourier": 2.779655083445234e-17,
+          "polar": 4.1850303038650883e-10
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 256,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999998873477,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 1.2563651228559392e-15,
+        "eigenphases": [
+          -8.258995757571662e-07,
+          8.258995757571662e-07
+        ],
+        "det_real": 0.9999999999999989,
+        "loss": 3.4150460237469815e-13,
+        "error": {
+          "centered": 6.226838348501142e-08,
+          "fourier": 8.735842537771705e-17,
+          "polar": 1.0464698761985504e-10
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 512,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999718352,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 3.244175301896039e-14,
+        "eigenphases": [
+          -8.259780595599491e-07,
+          8.259780595599491e-07
+        ],
+        "det_real": 1.0000000000000169,
+        "loss": 3.326228181776969e-13,
+        "error": {
+          "centered": 1.5574338988741456e-08,
+          "fourier": 1.1209401089902916e-16,
+          "polar": 2.6162695064471648e-11
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 1024,
+        "support_ratio": 0.9999999999999992,
+        "retention": 0.9999999999929587,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 9.770105190225503e-15,
+        "eigenphases": [
+          -8.259976807812679e-07,
+          8.259976807812679e-07
+        ],
+        "det_real": 1.0000000000000056,
+        "loss": 3.383959779057477e-13,
+        "error": {
+          "centered": 3.8940376129503144e-09,
+          "fourier": 3.0845763565449415e-17,
+          "polar": 6.54121460554858e-12
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 2048,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999999999982394,
+        "edge_max_condition": 1.0000000000000009,
+        "status": "admitted",
+        "unitary_error": 6.083861019035948e-15,
+        "eigenphases": [
+          -8.260025877449933e-07,
+          8.260025877449933e-07
+        ],
+        "det_real": 1.000000000000003,
+        "loss": 3.396172232328354e-13,
+        "error": {
+          "centered": 9.735375854137982e-10,
+          "fourier": 6.981637304008049e-17,
+          "polar": 1.6346167790029777e-12
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 4096,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999999999995592,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 5.418334262076767e-14,
+        "eigenphases": [
+          -8.260038144581579e-07,
+          8.260038144581579e-07
+        ],
+        "det_real": 1.0000000000000293,
+        "loss": 3.26405569239796e-13,
+        "error": {
+          "centered": 2.4338626249196696e-10,
+          "fourier": 5.071525068390398e-17,
+          "polar": 4.088493487330419e-13
+        }
+      },
+      {
+        "rank": 2,
+        "nodes": 8192,
+        "support_ratio": 0.9999999999999991,
+        "retention": 0.9999999999998892,
+        "edge_max_condition": 1.000000000000001,
+        "status": "admitted",
+        "unitary_error": 1.5810528902651409e-13,
+        "eigenphases": [
+          -8.260041209907091e-07,
+          8.260041209907091e-07
+        ],
+        "det_real": 1.0000000000000902,
+        "loss": 2.9598545836506673e-13,
+        "error": {
+          "centered": 6.084661768423187e-11,
+          "fourier": 4.4362334172907275e-16,
+          "polar": 1.0192185872188395e-13
+        }
+      }
+    ]
+  }
+}

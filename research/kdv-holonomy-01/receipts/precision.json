@@ -1,0 +1,54 @@
+{
+  "shifted": {
+    "family": "kp",
+    "scale": "1e-8",
+    "radius": "0.35",
+    "center": "1",
+    "ell": "1e-8",
+    "time": "1"
+  },
+  "double_gate": "insufficient support or coordinate precision",
+  "nodes_per_circle": 256,
+  "condition_estimate": 5.999999999999999e+16,
+  "unprotected": [
+    {
+      "digits": 15,
+      "spurious_chord": 0.5224897101346264
+    },
+    {
+      "digits": 16,
+      "spurious_chord": 0.054730292406931905
+    },
+    {
+      "digits": 18,
+      "spurious_chord": 0.0012085317923380555
+    },
+    {
+      "digits": 20,
+      "spurious_chord": 1.2788989048231305e-05
+    },
+    {
+      "digits": 24,
+      "spurious_chord": 1.5221197657360983e-10
+    },
+    {
+      "digits": 32,
+      "spurious_chord": 9.980720901385133e-18
+    },
+    {
+      "digits": 40,
+      "spurious_chord": 1.1235448863668315e-25
+    },
+    {
+      "digits": 60,
+      "spurious_chord": 1.124043356100187e-45
+    }
+  ],
+  "adaptive_reference": {
+    "phase": "-0.72660347997098686676235077533604",
+    "nodes": 128,
+    "digits": 69,
+    "mesh_delta": 1.5650512164603188e-38,
+    "precision_delta": 1.908738053248396e-38
+  }
+}
