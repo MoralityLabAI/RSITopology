@@ -1,0 +1,2414 @@
+{
+  "kp_cubic": {
+    "tau": "6*t + x**3 - 6*x*y",
+    "numerator": "1",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    },
+    "arcs": {
+      "fixed_1": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 1,
+        "bound": 1,
+        "depth": 1,
+        "nodes": 1,
+        "U": "(-h**4 + 3*h**3 - 3*h**2 - 2*h*x - h + 2*x + 4)/(h**7 - 6*h**6 + 15*h**5 - 20*h**4 + 11*h**3 + 6*h**2 - 11*h + 4)",
+        "V": "(-h**5*x - h**5 + 4*h**4*x + 4*h**4 - 6*h**3*x - 6*h**3 - 2*h**2*x**2 + 2*h**2 + 4*h*x**2 + 9*h*x + 5*h - 2*x**2 - 6*x)/(3*h**8 - 21*h**7 + 63*h**6 - 105*h**5 + 93*h**4 - 15*h**3 - 51*h**2 + 45*h - 12)",
+        "jet_bound": 1,
+        "old_equality": true,
+        "positive_depth": 1,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**4 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x + 2*h**3 + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x - 3*h*x**3 - 9*h*x**2 - 6*h*x + h + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 1,
+              "common": "1",
+              "initial": [
+                "1",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "1",
+                "6 - 6*x"
+              ],
+              "children": [],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "fixed_2": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 2,
+        "bound": 2,
+        "depth": 2,
+        "nodes": 2,
+        "U": "(-h**5 + 3*h**4 - 3*h**3 + h**2 - 2*h*x - 2*h + 2*x + 4)/(h**8 - 6*h**7 + 15*h**6 - 20*h**5 + 15*h**4 - 10*h**3 + 13*h**2 - 12*h + 4)",
+        "V": "(-h**6*x - h**6 + 4*h**5*x + 4*h**5 - 6*h**4*x - 6*h**4 + 4*h**3*x + 4*h**3 - 2*h**2*x**2 - 5*h**2*x - 3*h**2 + 4*h*x**2 + 10*h*x + 6*h - 2*x**2 - 6*x)/(3*h**9 - 21*h**8 + 63*h**7 - 105*h**6 + 105*h**5 - 75*h**4 + 69*h**3 - 75*h**2 + 48*h - 12)",
+        "jet_bound": 2,
+        "old_equality": true,
+        "positive_depth": 2,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**5 + 3*h**4 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x - 4*h**3 + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x + 4*h**2 - 3*h*x**3 - 9*h*x**2 - 6*h*x + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 0,
+              "common": "x - 1",
+              "initial": [
+                "0",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "0",
+                "-6"
+              ],
+              "children": [
+                {
+                  "level": "2",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "1",
+                    "6 - 6*x"
+                  ],
+                  "reduced": [
+                    "1",
+                    "6 - 6*x"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1",
+                    "1": "0",
+                    "2": "1",
+                    "3": "2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "fixed_3": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 3,
+        "bound": 3,
+        "depth": 3,
+        "nodes": 3,
+        "U": "(-h**6 + 3*h**5 - 3*h**4 + h**3 - 2*h*x - 2*h + 2*x + 4)/(h**9 - 6*h**8 + 15*h**7 - 20*h**6 + 15*h**5 - 6*h**4 - 3*h**3 + 12*h**2 - 12*h + 4)",
+        "V": "(-h**7*x - h**7 + 4*h**6*x + 4*h**6 - 6*h**5*x - 6*h**5 + 4*h**4*x + 4*h**4 - h**3*x - h**3 - 2*h**2*x**2 - 4*h**2*x - 2*h**2 + 4*h*x**2 + 10*h*x + 6*h - 2*x**2 - 6*x)/(3*h**10 - 21*h**9 + 63*h**8 - 105*h**7 + 105*h**6 - 63*h**5 + 9*h**4 + 45*h**3 - 72*h**2 + 48*h - 12)",
+        "jet_bound": 3,
+        "old_equality": true,
+        "positive_depth": 3,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**6 + 3*h**5 - 3*h**4 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x + 3*h**2 - 3*h*x**3 - 9*h*x**2 - 6*h*x + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 0,
+              "common": "x - 1",
+              "initial": [
+                "0",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "0",
+                "-6"
+              ],
+              "children": [
+                {
+                  "level": "2",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 0,
+                  "common": "x - 1",
+                  "initial": [
+                    "0",
+                    "6 - 6*x"
+                  ],
+                  "reduced": [
+                    "0",
+                    "-6"
+                  ],
+                  "children": [
+                    {
+                      "level": "3",
+                      "chart": "x",
+                      "center": [
+                        [
+                          "1",
+                          "1"
+                        ],
+                        [
+                          "2",
+                          "1"
+                        ]
+                      ],
+                      "modulus": null,
+                      "copies": 1,
+                      "incoming": 1,
+                      "flux": 1,
+                      "common": "1",
+                      "initial": [
+                        "1",
+                        "6 - 6*x"
+                      ],
+                      "reduced": [
+                        "1",
+                        "6 - 6*x"
+                      ],
+                      "children": [],
+                      "joint_orders": {
+                        "0": "1",
+                        "1": "0",
+                        "2": "2",
+                        "3": "4"
+                      }
+                    }
+                  ],
+                  "joint_orders": {
+                    "0": "1",
+                    "1": "0",
+                    "2": "1",
+                    "3": "2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "fixed_5": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 5,
+        "bound": 5,
+        "depth": 5,
+        "nodes": 5,
+        "U": "(-h**8 + 3*h**7 - 3*h**6 + h**5 - 2*h*x - 2*h + 2*x + 4)/(h**11 - 6*h**10 + 15*h**9 - 20*h**8 + 15*h**7 - 6*h**6 + h**5 - 4*h**3 + 12*h**2 - 12*h + 4)",
+        "V": "(-h**9*x - h**9 + 4*h**8*x + 4*h**8 - 6*h**7*x - 6*h**7 + 4*h**6*x + 4*h**6 - h**5*x - h**5 - 2*h**2*x**2 - 4*h**2*x - 2*h**2 + 4*h*x**2 + 10*h*x + 6*h - 2*x**2 - 6*x)/(3*h**12 - 21*h**11 + 63*h**10 - 105*h**9 + 105*h**8 - 63*h**7 + 21*h**6 - 3*h**5 - 12*h**4 + 48*h**3 - 72*h**2 + 48*h - 12)",
+        "jet_bound": 5,
+        "old_equality": true,
+        "positive_depth": 5,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**8 + 3*h**7 - 3*h**6 + h**5 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x - h**3 + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x + 3*h**2 - 3*h*x**3 - 9*h*x**2 - 6*h*x + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 0,
+              "common": "x - 1",
+              "initial": [
+                "0",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "0",
+                "-6"
+              ],
+              "children": [
+                {
+                  "level": "2",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 0,
+                  "common": "x - 1",
+                  "initial": [
+                    "0",
+                    "6 - 6*x"
+                  ],
+                  "reduced": [
+                    "0",
+                    "-6"
+                  ],
+                  "children": [
+                    {
+                      "level": "3",
+                      "chart": "x",
+                      "center": [
+                        [
+                          "1",
+                          "1"
+                        ],
+                        [
+                          "2",
+                          "1"
+                        ]
+                      ],
+                      "modulus": null,
+                      "copies": 1,
+                      "incoming": 1,
+                      "flux": 0,
+                      "common": "x - 1",
+                      "initial": [
+                        "0",
+                        "6 - 6*x"
+                      ],
+                      "reduced": [
+                        "0",
+                        "-6"
+                      ],
+                      "children": [
+                        {
+                          "level": "4",
+                          "chart": "x",
+                          "center": [
+                            [
+                              "1",
+                              "1"
+                            ],
+                            [
+                              "2",
+                              "1"
+                            ],
+                            [
+                              "3",
+                              "1"
+                            ]
+                          ],
+                          "modulus": null,
+                          "copies": 1,
+                          "incoming": 1,
+                          "flux": 0,
+                          "common": "x - 1",
+                          "initial": [
+                            "0",
+                            "6 - 6*x"
+                          ],
+                          "reduced": [
+                            "0",
+                            "-6"
+                          ],
+                          "children": [
+                            {
+                              "level": "5",
+                              "chart": "x",
+                              "center": [
+                                [
+                                  "1",
+                                  "1"
+                                ],
+                                [
+                                  "2",
+                                  "1"
+                                ],
+                                [
+                                  "3",
+                                  "1"
+                                ],
+                                [
+                                  "4",
+                                  "1"
+                                ]
+                              ],
+                              "modulus": null,
+                              "copies": 1,
+                              "incoming": 1,
+                              "flux": 1,
+                              "common": "1",
+                              "initial": [
+                                "1",
+                                "6 - 6*x"
+                              ],
+                              "reduced": [
+                                "1",
+                                "6 - 6*x"
+                              ],
+                              "children": [],
+                              "joint_orders": {
+                                "0": "1",
+                                "1": "0",
+                                "2": "4",
+                                "3": "8"
+                              }
+                            }
+                          ],
+                          "joint_orders": {
+                            "0": "1",
+                            "1": "0",
+                            "2": "3",
+                            "3": "6"
+                          }
+                        }
+                      ],
+                      "joint_orders": {
+                        "0": "1",
+                        "1": "0",
+                        "2": "2",
+                        "3": "4"
+                      }
+                    }
+                  ],
+                  "joint_orders": {
+                    "0": "1",
+                    "1": "0",
+                    "2": "1",
+                    "3": "2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "fixed_8": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 8,
+        "bound": 8,
+        "depth": 8,
+        "nodes": 8,
+        "U": "(-h**11 + 3*h**10 - 3*h**9 + h**8 - 2*h*x - 2*h + 2*x + 4)/(h**14 - 6*h**13 + 15*h**12 - 20*h**11 + 15*h**10 - 6*h**9 + h**8 - 4*h**3 + 12*h**2 - 12*h + 4)",
+        "V": "(-h**12*x - h**12 + 4*h**11*x + 4*h**11 - 6*h**10*x - 6*h**10 + 4*h**9*x + 4*h**9 - h**8*x - h**8 - 2*h**2*x**2 - 4*h**2*x - 2*h**2 + 4*h*x**2 + 10*h*x + 6*h - 2*x**2 - 6*x)/(3*h**15 - 21*h**14 + 63*h**13 - 105*h**12 + 105*h**11 - 63*h**10 + 21*h**9 - 3*h**8 - 12*h**4 + 48*h**3 - 72*h**2 + 48*h - 12)",
+        "jet_bound": 8,
+        "old_equality": true,
+        "positive_depth": 8,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**11 + 3*h**10 - 3*h**9 + h**8 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x - h**3 + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x + 3*h**2 - 3*h*x**3 - 9*h*x**2 - 6*h*x + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 0,
+              "common": "x - 1",
+              "initial": [
+                "0",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "0",
+                "-6"
+              ],
+              "children": [
+                {
+                  "level": "2",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 0,
+                  "common": "x - 1",
+                  "initial": [
+                    "0",
+                    "6 - 6*x"
+                  ],
+                  "reduced": [
+                    "0",
+                    "-6"
+                  ],
+                  "children": [
+                    {
+                      "level": "3",
+                      "chart": "x",
+                      "center": [
+                        [
+                          "1",
+                          "1"
+                        ],
+                        [
+                          "2",
+                          "1"
+                        ]
+                      ],
+                      "modulus": null,
+                      "copies": 1,
+                      "incoming": 1,
+                      "flux": 0,
+                      "common": "x - 1",
+                      "initial": [
+                        "0",
+                        "6 - 6*x"
+                      ],
+                      "reduced": [
+                        "0",
+                        "-6"
+                      ],
+                      "children": [
+                        {
+                          "level": "4",
+                          "chart": "x",
+                          "center": [
+                            [
+                              "1",
+                              "1"
+                            ],
+                            [
+                              "2",
+                              "1"
+                            ],
+                            [
+                              "3",
+                              "1"
+                            ]
+                          ],
+                          "modulus": null,
+                          "copies": 1,
+                          "incoming": 1,
+                          "flux": 0,
+                          "common": "x - 1",
+                          "initial": [
+                            "0",
+                            "6 - 6*x"
+                          ],
+                          "reduced": [
+                            "0",
+                            "-6"
+                          ],
+                          "children": [
+                            {
+                              "level": "5",
+                              "chart": "x",
+                              "center": [
+                                [
+                                  "1",
+                                  "1"
+                                ],
+                                [
+                                  "2",
+                                  "1"
+                                ],
+                                [
+                                  "3",
+                                  "1"
+                                ],
+                                [
+                                  "4",
+                                  "1"
+                                ]
+                              ],
+                              "modulus": null,
+                              "copies": 1,
+                              "incoming": 1,
+                              "flux": 0,
+                              "common": "x - 1",
+                              "initial": [
+                                "0",
+                                "6 - 6*x"
+                              ],
+                              "reduced": [
+                                "0",
+                                "-6"
+                              ],
+                              "children": [
+                                {
+                                  "level": "6",
+                                  "chart": "x",
+                                  "center": [
+                                    [
+                                      "1",
+                                      "1"
+                                    ],
+                                    [
+                                      "2",
+                                      "1"
+                                    ],
+                                    [
+                                      "3",
+                                      "1"
+                                    ],
+                                    [
+                                      "4",
+                                      "1"
+                                    ],
+                                    [
+                                      "5",
+                                      "1"
+                                    ]
+                                  ],
+                                  "modulus": null,
+                                  "copies": 1,
+                                  "incoming": 1,
+                                  "flux": 0,
+                                  "common": "x - 1",
+                                  "initial": [
+                                    "0",
+                                    "6 - 6*x"
+                                  ],
+                                  "reduced": [
+                                    "0",
+                                    "-6"
+                                  ],
+                                  "children": [
+                                    {
+                                      "level": "7",
+                                      "chart": "x",
+                                      "center": [
+                                        [
+                                          "1",
+                                          "1"
+                                        ],
+                                        [
+                                          "2",
+                                          "1"
+                                        ],
+                                        [
+                                          "3",
+                                          "1"
+                                        ],
+                                        [
+                                          "4",
+                                          "1"
+                                        ],
+                                        [
+                                          "5",
+                                          "1"
+                                        ],
+                                        [
+                                          "6",
+                                          "1"
+                                        ]
+                                      ],
+                                      "modulus": null,
+                                      "copies": 1,
+                                      "incoming": 1,
+                                      "flux": 0,
+                                      "common": "x - 1",
+                                      "initial": [
+                                        "0",
+                                        "6 - 6*x"
+                                      ],
+                                      "reduced": [
+                                        "0",
+                                        "-6"
+                                      ],
+                                      "children": [
+                                        {
+                                          "level": "8",
+                                          "chart": "x",
+                                          "center": [
+                                            [
+                                              "1",
+                                              "1"
+                                            ],
+                                            [
+                                              "2",
+                                              "1"
+                                            ],
+                                            [
+                                              "3",
+                                              "1"
+                                            ],
+                                            [
+                                              "4",
+                                              "1"
+                                            ],
+                                            [
+                                              "5",
+                                              "1"
+                                            ],
+                                            [
+                                              "6",
+                                              "1"
+                                            ],
+                                            [
+                                              "7",
+                                              "1"
+                                            ]
+                                          ],
+                                          "modulus": null,
+                                          "copies": 1,
+                                          "incoming": 1,
+                                          "flux": 1,
+                                          "common": "1",
+                                          "initial": [
+                                            "1",
+                                            "6 - 6*x"
+                                          ],
+                                          "reduced": [
+                                            "1",
+                                            "6 - 6*x"
+                                          ],
+                                          "children": [],
+                                          "joint_orders": {
+                                            "0": "1",
+                                            "1": "0",
+                                            "2": "7",
+                                            "3": "14"
+                                          }
+                                        }
+                                      ],
+                                      "joint_orders": {
+                                        "0": "1",
+                                        "1": "0",
+                                        "2": "6",
+                                        "3": "12"
+                                      }
+                                    }
+                                  ],
+                                  "joint_orders": {
+                                    "0": "1",
+                                    "1": "0",
+                                    "2": "5",
+                                    "3": "10"
+                                  }
+                                }
+                              ],
+                              "joint_orders": {
+                                "0": "1",
+                                "1": "0",
+                                "2": "4",
+                                "3": "8"
+                              }
+                            }
+                          ],
+                          "joint_orders": {
+                            "0": "1",
+                            "1": "0",
+                            "2": "3",
+                            "3": "6"
+                          }
+                        }
+                      ],
+                      "joint_orders": {
+                        "0": "1",
+                        "1": "0",
+                        "2": "2",
+                        "3": "4"
+                      }
+                    }
+                  ],
+                  "joint_orders": {
+                    "0": "1",
+                    "1": "0",
+                    "2": "1",
+                    "3": "2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "fixed_13": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 13,
+        "bound": 13,
+        "depth": 13,
+        "nodes": 13,
+        "U": "(-h**16 + 3*h**15 - 3*h**14 + h**13 - 2*h*x - 2*h + 2*x + 4)/(h**19 - 6*h**18 + 15*h**17 - 20*h**16 + 15*h**15 - 6*h**14 + h**13 - 4*h**3 + 12*h**2 - 12*h + 4)",
+        "V": "(-h**17*x - h**17 + 4*h**16*x + 4*h**16 - 6*h**15*x - 6*h**15 + 4*h**14*x + 4*h**14 - h**13*x - h**13 - 2*h**2*x**2 - 4*h**2*x - 2*h**2 + 4*h*x**2 + 10*h*x + 6*h - 2*x**2 - 6*x)/(3*h**20 - 21*h**19 + 63*h**18 - 105*h**17 + 105*h**16 - 63*h**15 + 21*h**14 - 3*h**13 - 12*h**4 + 48*h**3 - 72*h**2 + 48*h - 12)",
+        "jet_bound": 13,
+        "old_equality": true,
+        "positive_depth": 13,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h**16 + 3*h**15 - 3*h**14 + h**13 - h**3*x**3 - 3*h**3*x**2 - 3*h**3*x - h**3 + 3*h**2*x**3 + 9*h**2*x**2 + 9*h**2*x + 3*h**2 - 3*h*x**3 - 9*h*x**2 - 6*h*x + x**3 + 3*x**2",
+          "3*h**3*x**2 + 6*h**3*x + 3*h**3 - 9*h**2*x**2 - 18*h**2*x - 9*h**2 + 9*h*x**2 + 18*h*x + 6*h - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "1",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 0,
+              "common": "x - 1",
+              "initial": [
+                "0",
+                "6 - 6*x"
+              ],
+              "reduced": [
+                "0",
+                "-6"
+              ],
+              "children": [
+                {
+                  "level": "2",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 0,
+                  "common": "x - 1",
+                  "initial": [
+                    "0",
+                    "6 - 6*x"
+                  ],
+                  "reduced": [
+                    "0",
+                    "-6"
+                  ],
+                  "children": [
+                    {
+                      "level": "3",
+                      "chart": "x",
+                      "center": [
+                        [
+                          "1",
+                          "1"
+                        ],
+                        [
+                          "2",
+                          "1"
+                        ]
+                      ],
+                      "modulus": null,
+                      "copies": 1,
+                      "incoming": 1,
+                      "flux": 0,
+                      "common": "x - 1",
+                      "initial": [
+                        "0",
+                        "6 - 6*x"
+                      ],
+                      "reduced": [
+                        "0",
+                        "-6"
+                      ],
+                      "children": [
+                        {
+                          "level": "4",
+                          "chart": "x",
+                          "center": [
+                            [
+                              "1",
+                              "1"
+                            ],
+                            [
+                              "2",
+                              "1"
+                            ],
+                            [
+                              "3",
+                              "1"
+                            ]
+                          ],
+                          "modulus": null,
+                          "copies": 1,
+                          "incoming": 1,
+                          "flux": 0,
+                          "common": "x - 1",
+                          "initial": [
+                            "0",
+                            "6 - 6*x"
+                          ],
+                          "reduced": [
+                            "0",
+                            "-6"
+                          ],
+                          "children": [
+                            {
+                              "level": "5",
+                              "chart": "x",
+                              "center": [
+                                [
+                                  "1",
+                                  "1"
+                                ],
+                                [
+                                  "2",
+                                  "1"
+                                ],
+                                [
+                                  "3",
+                                  "1"
+                                ],
+                                [
+                                  "4",
+                                  "1"
+                                ]
+                              ],
+                              "modulus": null,
+                              "copies": 1,
+                              "incoming": 1,
+                              "flux": 0,
+                              "common": "x - 1",
+                              "initial": [
+                                "0",
+                                "6 - 6*x"
+                              ],
+                              "reduced": [
+                                "0",
+                                "-6"
+                              ],
+                              "children": [
+                                {
+                                  "level": "6",
+                                  "chart": "x",
+                                  "center": [
+                                    [
+                                      "1",
+                                      "1"
+                                    ],
+                                    [
+                                      "2",
+                                      "1"
+                                    ],
+                                    [
+                                      "3",
+                                      "1"
+                                    ],
+                                    [
+                                      "4",
+                                      "1"
+                                    ],
+                                    [
+                                      "5",
+                                      "1"
+                                    ]
+                                  ],
+                                  "modulus": null,
+                                  "copies": 1,
+                                  "incoming": 1,
+                                  "flux": 0,
+                                  "common": "x - 1",
+                                  "initial": [
+                                    "0",
+                                    "6 - 6*x"
+                                  ],
+                                  "reduced": [
+                                    "0",
+                                    "-6"
+                                  ],
+                                  "children": [
+                                    {
+                                      "level": "7",
+                                      "chart": "x",
+                                      "center": [
+                                        [
+                                          "1",
+                                          "1"
+                                        ],
+                                        [
+                                          "2",
+                                          "1"
+                                        ],
+                                        [
+                                          "3",
+                                          "1"
+                                        ],
+                                        [
+                                          "4",
+                                          "1"
+                                        ],
+                                        [
+                                          "5",
+                                          "1"
+                                        ],
+                                        [
+                                          "6",
+                                          "1"
+                                        ]
+                                      ],
+                                      "modulus": null,
+                                      "copies": 1,
+                                      "incoming": 1,
+                                      "flux": 0,
+                                      "common": "x - 1",
+                                      "initial": [
+                                        "0",
+                                        "6 - 6*x"
+                                      ],
+                                      "reduced": [
+                                        "0",
+                                        "-6"
+                                      ],
+                                      "children": [
+                                        {
+                                          "level": "8",
+                                          "chart": "x",
+                                          "center": [
+                                            [
+                                              "1",
+                                              "1"
+                                            ],
+                                            [
+                                              "2",
+                                              "1"
+                                            ],
+                                            [
+                                              "3",
+                                              "1"
+                                            ],
+                                            [
+                                              "4",
+                                              "1"
+                                            ],
+                                            [
+                                              "5",
+                                              "1"
+                                            ],
+                                            [
+                                              "6",
+                                              "1"
+                                            ],
+                                            [
+                                              "7",
+                                              "1"
+                                            ]
+                                          ],
+                                          "modulus": null,
+                                          "copies": 1,
+                                          "incoming": 1,
+                                          "flux": 0,
+                                          "common": "x - 1",
+                                          "initial": [
+                                            "0",
+                                            "6 - 6*x"
+                                          ],
+                                          "reduced": [
+                                            "0",
+                                            "-6"
+                                          ],
+                                          "children": [
+                                            {
+                                              "level": "9",
+                                              "chart": "x",
+                                              "center": [
+                                                [
+                                                  "1",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "2",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "3",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "4",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "5",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "6",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "7",
+                                                  "1"
+                                                ],
+                                                [
+                                                  "8",
+                                                  "1"
+                                                ]
+                                              ],
+                                              "modulus": null,
+                                              "copies": 1,
+                                              "incoming": 1,
+                                              "flux": 0,
+                                              "common": "x - 1",
+                                              "initial": [
+                                                "0",
+                                                "6 - 6*x"
+                                              ],
+                                              "reduced": [
+                                                "0",
+                                                "-6"
+                                              ],
+                                              "children": [
+                                                {
+                                                  "level": "10",
+                                                  "chart": "x",
+                                                  "center": [
+                                                    [
+                                                      "1",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "2",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "3",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "4",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "5",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "6",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "7",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "8",
+                                                      "1"
+                                                    ],
+                                                    [
+                                                      "9",
+                                                      "1"
+                                                    ]
+                                                  ],
+                                                  "modulus": null,
+                                                  "copies": 1,
+                                                  "incoming": 1,
+                                                  "flux": 0,
+                                                  "common": "x - 1",
+                                                  "initial": [
+                                                    "0",
+                                                    "6 - 6*x"
+                                                  ],
+                                                  "reduced": [
+                                                    "0",
+                                                    "-6"
+                                                  ],
+                                                  "children": [
+                                                    {
+                                                      "level": "11",
+                                                      "chart": "x",
+                                                      "center": [
+                                                        [
+                                                          "1",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "2",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "3",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "4",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "5",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "6",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "7",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "8",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "9",
+                                                          "1"
+                                                        ],
+                                                        [
+                                                          "10",
+                                                          "1"
+                                                        ]
+                                                      ],
+                                                      "modulus": null,
+                                                      "copies": 1,
+                                                      "incoming": 1,
+                                                      "flux": 0,
+                                                      "common": "x - 1",
+                                                      "initial": [
+                                                        "0",
+                                                        "6 - 6*x"
+                                                      ],
+                                                      "reduced": [
+                                                        "0",
+                                                        "-6"
+                                                      ],
+                                                      "children": [
+                                                        {
+                                                          "level": "12",
+                                                          "chart": "x",
+                                                          "center": [
+                                                            [
+                                                              "1",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "2",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "3",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "4",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "5",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "6",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "7",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "8",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "9",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "10",
+                                                              "1"
+                                                            ],
+                                                            [
+                                                              "11",
+                                                              "1"
+                                                            ]
+                                                          ],
+                                                          "modulus": null,
+                                                          "copies": 1,
+                                                          "incoming": 1,
+                                                          "flux": 0,
+                                                          "common": "x - 1",
+                                                          "initial": [
+                                                            "0",
+                                                            "6 - 6*x"
+                                                          ],
+                                                          "reduced": [
+                                                            "0",
+                                                            "-6"
+                                                          ],
+                                                          "children": [
+                                                            {
+                                                              "level": "13",
+                                                              "chart": "x",
+                                                              "center": [
+                                                                [
+                                                                  "1",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "2",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "3",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "4",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "5",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "6",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "7",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "8",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "9",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "10",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "11",
+                                                                  "1"
+                                                                ],
+                                                                [
+                                                                  "12",
+                                                                  "1"
+                                                                ]
+                                                              ],
+                                                              "modulus": null,
+                                                              "copies": 1,
+                                                              "incoming": 1,
+                                                              "flux": 1,
+                                                              "common": "1",
+                                                              "initial": [
+                                                                "1",
+                                                                "6 - 6*x"
+                                                              ],
+                                                              "reduced": [
+                                                                "1",
+                                                                "6 - 6*x"
+                                                              ],
+                                                              "children": [],
+                                                              "joint_orders": {
+                                                                "0": "1",
+                                                                "1": "0",
+                                                                "2": "12",
+                                                                "3": "24"
+                                                              }
+                                                            }
+                                                          ],
+                                                          "joint_orders": {
+                                                            "0": "1",
+                                                            "1": "0",
+                                                            "2": "11",
+                                                            "3": "22"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "joint_orders": {
+                                                        "0": "1",
+                                                        "1": "0",
+                                                        "2": "10",
+                                                        "3": "20"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "joint_orders": {
+                                                    "0": "1",
+                                                    "1": "0",
+                                                    "2": "9",
+                                                    "3": "18"
+                                                  }
+                                                }
+                                              ],
+                                              "joint_orders": {
+                                                "0": "1",
+                                                "1": "0",
+                                                "2": "8",
+                                                "3": "16"
+                                              }
+                                            }
+                                          ],
+                                          "joint_orders": {
+                                            "0": "1",
+                                            "1": "0",
+                                            "2": "7",
+                                            "3": "14"
+                                          }
+                                        }
+                                      ],
+                                      "joint_orders": {
+                                        "0": "1",
+                                        "1": "0",
+                                        "2": "6",
+                                        "3": "12"
+                                      }
+                                    }
+                                  ],
+                                  "joint_orders": {
+                                    "0": "1",
+                                    "1": "0",
+                                    "2": "5",
+                                    "3": "10"
+                                  }
+                                }
+                              ],
+                              "joint_orders": {
+                                "0": "1",
+                                "1": "0",
+                                "2": "4",
+                                "3": "8"
+                              }
+                            }
+                          ],
+                          "joint_orders": {
+                            "0": "1",
+                            "1": "0",
+                            "2": "3",
+                            "3": "6"
+                          }
+                        }
+                      ],
+                      "joint_orders": {
+                        "0": "1",
+                        "1": "0",
+                        "2": "2",
+                        "3": "4"
+                      }
+                    }
+                  ],
+                  "joint_orders": {
+                    "0": "1",
+                    "1": "0",
+                    "2": "1",
+                    "3": "2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      },
+      "moving_8": {
+        "chart": "x",
+        "multiplicity": 1,
+        "B": 8,
+        "bound": 8,
+        "depth": 1,
+        "nodes": 1,
+        "U": "(-h**11 + 3*h**10 - 3*h**9 + h**8 - 2*h*x + 2*x + 4)/(h**12 - 4*h**11 + 6*h**10 - 4*h**9 + h**8 - 4*h + 4)",
+        "V": "(-h**11*x + 3*h**10*x + h**10 - 3*h**9*x - 2*h**9 + h**8*x + h**8 - 2*h*x**2 + 2*x**2 + 6*x)/(3*h**12 - 12*h**11 + 18*h**10 - 12*h**9 + 3*h**8 - 12*h + 12)",
+        "jet_bound": 8,
+        "old_equality": false,
+        "positive_depth": 1,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "h**2 - 2*h + 1",
+        "pair": [
+          "-h**9 + h**8 - h*x**3 + x**3 + 3*x**2",
+          "3*h*x**2 - 3*x**2 - 6*x"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 2,
+          "common": "x",
+          "initial": [
+            "x**3 + 3*x**2",
+            "-3*x**2 - 6*x"
+          ],
+          "reduced": [
+            "x**2 + 3*x",
+            "-3*x - 6"
+          ],
+          "children": [
+            {
+              "level": "8",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 1,
+              "flux": 1,
+              "common": "1",
+              "initial": [
+                "1",
+                "-6*x"
+              ],
+              "reduced": [
+                "1",
+                "-6*x"
+              ],
+              "children": [],
+              "joint_orders": {
+                "0": "8",
+                "1": "0",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kp_quadratic": {
+    "tau": "x**2 + 2*y",
+    "numerator": "2*x",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    },
+    "arcs": {
+      "y=h/2": {
+        "chart": "x",
+        "multiplicity": 2,
+        "B": 2,
+        "bound": 3,
+        "depth": 2,
+        "nodes": 3,
+        "U": "x/4",
+        "V": "h/2 + x**2/4",
+        "jet_bound": 2,
+        "old_equality": false,
+        "positive_depth": 2,
+        "positive_zooms": 2,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "2*h*x + 2*x**3",
+          "2*h - 2*x**2"
+        ],
+        "degree": 3,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 3,
+          "flux": 1,
+          "common": "x**2",
+          "initial": [
+            "2*x**3",
+            "-2*x**2"
+          ],
+          "reduced": [
+            "2*x",
+            "-2"
+          ],
+          "children": [
+            {
+              "level": "1/2",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 2,
+              "flux": 0,
+              "common": "x**2 - 1",
+              "initial": [
+                "0",
+                "2 - 2*x**2"
+              ],
+              "reduced": [
+                "0",
+                "-2"
+              ],
+              "children": [
+                {
+                  "level": "1",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/2",
+                      "1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "4",
+                    "-4*x"
+                  ],
+                  "reduced": [
+                    "4",
+                    "-4*x"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/2",
+                    "1": "0",
+                    "2": "0",
+                    "3": "1/2"
+                  }
+                },
+                {
+                  "level": "1",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/2",
+                      "-1"
+                    ]
+                  ],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "-4",
+                    "4*x"
+                  ],
+                  "reduced": [
+                    "-4",
+                    "4*x"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/2",
+                    "1": "0",
+                    "2": "0",
+                    "3": "1/2"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "1",
+                "2": "0",
+                "3": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kp_quartic": {
+    "tau": "24*t*x + x**4 + 12*x**2*y + 12*y**2",
+    "numerator": "-3*x**4 - 12*x**2*y + 12*y**2",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    },
+    "arcs": {
+      "y=0,t=h/12": {
+        "chart": "x",
+        "multiplicity": 4,
+        "B": 1,
+        "bound": 1,
+        "depth": 1,
+        "nodes": 1,
+        "U": "0",
+        "V": "-1/18",
+        "jet_bound": 1,
+        "old_equality": true,
+        "positive_depth": 1,
+        "positive_zooms": 1,
+        "M": 1,
+        "cancelled": "x**4",
+        "pair": [
+          "-6*h*x - 3*x**4",
+          "-18*h"
+        ],
+        "degree": 4,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 4,
+          "flux": 0,
+          "common": "x**4",
+          "initial": [
+            "-3*x**4",
+            "0"
+          ],
+          "reduced": [
+            "-3",
+            "0"
+          ],
+          "children": [
+            {
+              "level": "1/4",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 4,
+              "flux": 4,
+              "common": "1",
+              "initial": [
+                "-3*x**4",
+                "-18"
+              ],
+              "reduced": [
+                "-3*x**4",
+                "-18"
+              ],
+              "children": [],
+              "joint_orders": {
+                "0": "1",
+                "1": "1",
+                "4": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kdv2": {
+    "tau": "-3*t + x**3",
+    "numerator": "x",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0,
+      "stationary_spectrum": 0
+    },
+    "arcs": {
+      "t=h/3": {
+        "chart": "x",
+        "multiplicity": 3,
+        "B": 2,
+        "bound": 4,
+        "depth": 2,
+        "nodes": 4,
+        "U": "4*x**2/3",
+        "V": "-h + 2*x**3/3",
+        "jet_bound": 3,
+        "old_equality": false,
+        "positive_depth": 2,
+        "positive_zooms": 3,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-h*x + x**4",
+          "-h - 2*x**3"
+        ],
+        "degree": 4,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 4,
+          "flux": 1,
+          "common": "x**3",
+          "initial": [
+            "x**4",
+            "-2*x**3"
+          ],
+          "reduced": [
+            "x",
+            "-2"
+          ],
+          "children": [
+            {
+              "level": "1/3",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 3,
+              "flux": 0,
+              "common": "x**3 + 1/2",
+              "initial": [
+                "0",
+                "-2*x**3 - 1"
+              ],
+              "reduced": [
+                "0",
+                "-2"
+              ],
+              "children": [
+                {
+                  "level": "2/3",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/3",
+                      "a"
+                    ]
+                  ],
+                  "modulus": "2*a**3 + 1",
+                  "copies": 3,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "-3*a/2",
+                    "-6*a**2*x"
+                  ],
+                  "reduced": [
+                    "-3*a/2",
+                    "-6*a**2*x"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/3",
+                    "1": "0",
+                    "2": "0",
+                    "3": "0",
+                    "4": "1/3"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "1",
+                "1": "1",
+                "3": "0",
+                "4": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kdv3": {
+    "tau": "-45*t**2 - 15*t*x**3 + x**6",
+    "numerator": "-3*t + x**3",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0,
+      "stationary_spectrum": 0
+    },
+    "arcs": {
+      "t=h/3": {
+        "chart": "x",
+        "multiplicity": 8,
+        "B": 5,
+        "bound": 33,
+        "depth": 2,
+        "nodes": 8,
+        "U": "h**2/5 - 14*h*x**3/405 + 8*x**6/405",
+        "V": "-7*h**2*x/1215 - 46*h*x**4/1215 + 8*x**7/1215",
+        "jet_bound": 29,
+        "old_equality": false,
+        "positive_depth": 2,
+        "positive_zooms": 7,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "5*h**3 - 6*h*x**6 + x**9",
+          "-30*h**2*x**2 + 6*h*x**5 - 3*x**8"
+        ],
+        "degree": 9,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 9,
+          "flux": 1,
+          "common": "x**8",
+          "initial": [
+            "x**9",
+            "-3*x**8"
+          ],
+          "reduced": [
+            "x",
+            "-3"
+          ],
+          "children": [
+            {
+              "level": "1/3",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 8,
+              "flux": 0,
+              "common": "x**8 - 2*x**5 + 10*x**2",
+              "initial": [
+                "0",
+                "-3*x**8 + 6*x**5 - 30*x**2"
+              ],
+              "reduced": [
+                "0",
+                "-3"
+              ],
+              "children": [
+                {
+                  "level": "1/2",
+                  "chart": "x",
+                  "center": [],
+                  "modulus": null,
+                  "copies": 1,
+                  "incoming": 2,
+                  "flux": 2,
+                  "common": "1",
+                  "initial": [
+                    "5",
+                    "-30*x**2"
+                  ],
+                  "reduced": [
+                    "5",
+                    "-30*x**2"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/3",
+                    "2": "0",
+                    "5": "0",
+                    "6": "1/3",
+                    "8": "0",
+                    "9": "1/3"
+                  }
+                },
+                {
+                  "level": "2/3",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/3",
+                      "a"
+                    ]
+                  ],
+                  "modulus": "a**6 - 2*a**3 + 10",
+                  "copies": 6,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "45 - 18*a**3",
+                    "x*(-18*a**4 + 180*a)"
+                  ],
+                  "reduced": [
+                    "45 - 18*a**3",
+                    "x*(-18*a**4 + 180*a)"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/3",
+                    "1": "0",
+                    "2": "0",
+                    "3": "0",
+                    "4": "0",
+                    "5": "0",
+                    "6": "0",
+                    "7": "0",
+                    "8": "0",
+                    "9": "1/3"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "3",
+                "2": "2",
+                "5": "1",
+                "6": "1",
+                "8": "0",
+                "9": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kdv4": {
+    "tau": "-4725*t**3*x - 45*t*x**7 + x**10",
+    "numerator": "-45*t**2 - 15*t*x**3 + x**6",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0,
+      "stationary_spectrum": 0
+    },
+    "arcs": {
+      "t=h/3": {
+        "chart": "x",
+        "multiplicity": 15,
+        "B": 10,
+        "bound": 136,
+        "depth": 2,
+        "nodes": 16,
+        "U": "24788*h**4*x**2/17222625 - 18424*h**3*x**5/12301875 - 6844*h**2*x**8/28704375 + 21328*h*x**11/430565625 - 1744*x**14/430565625",
+        "V": "-h**5/875 - 14578*h**4*x**3/17222625 + 6656*h**3*x**6/86113125 - 374*h**2*x**9/5740875 + 8602*h*x**12/430565625 - 436*x**15/430565625",
+        "jet_bound": 127,
+        "old_equality": false,
+        "positive_depth": 2,
+        "positive_zooms": 15,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "875*h**5*x + 875*h**4*x**4 - 100*h**3*x**7 + 70*h**2*x**10 - 20*h*x**13 + x**16",
+          "-875*h**5 + 1750*h**4*x**3 - 1400*h**3*x**6 - 250*h**2*x**9 + 50*h*x**12 - 4*x**15"
+        ],
+        "degree": 16,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 16,
+          "flux": 1,
+          "common": "x**15",
+          "initial": [
+            "x**16",
+            "-4*x**15"
+          ],
+          "reduced": [
+            "x",
+            "-4"
+          ],
+          "children": [
+            {
+              "level": "1/3",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 15,
+              "flux": 0,
+              "common": "x**15 - 25*x**12/2 + 125*x**9/2 + 350*x**6 - 875*x**3/2 + 875/4",
+              "initial": [
+                "0",
+                "-4*x**15 + 50*x**12 - 250*x**9 - 1400*x**6 + 1750*x**3 - 875"
+              ],
+              "reduced": [
+                "0",
+                "-4"
+              ],
+              "children": [
+                {
+                  "level": "2/3",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/3",
+                      "a"
+                    ]
+                  ],
+                  "modulus": "4*a**15 - 50*a**12 + 250*a**9 + 1400*a**6 - 1750*a**3 + 875",
+                  "copies": 15,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "-15*a**13/2 + 15*a**10/2 - 450*a**7 + 2625*a**4/2 + 2625*a/4",
+                    "x*(-60*a**14 + 600*a**11 - 2250*a**8 - 8400*a**5 + 5250*a**2)"
+                  ],
+                  "reduced": [
+                    "-15*a**13/2 + 15*a**10/2 - 450*a**7 + 2625*a**4/2 + 2625*a/4",
+                    "x*(-60*a**14 + 600*a**11 - 2250*a**8 - 8400*a**5 + 5250*a**2)"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/3",
+                    "1": "0",
+                    "2": "0",
+                    "3": "0",
+                    "4": "0",
+                    "5": "0",
+                    "6": "0",
+                    "7": "0",
+                    "8": "0",
+                    "9": "0",
+                    "10": "0",
+                    "11": "0",
+                    "12": "0",
+                    "13": "0",
+                    "14": "0",
+                    "15": "0",
+                    "16": "1/3"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "5",
+                "1": "5",
+                "3": "4",
+                "4": "4",
+                "6": "3",
+                "7": "3",
+                "9": "2",
+                "10": "2",
+                "12": "1",
+                "13": "1",
+                "15": "0",
+                "16": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "kdv5": {
+    "tau": "1488375*t**5 - 992250*t**4*x**3 - 33075*t**3*x**6 + 1575*t**2*x**9 - 105*t*x**12 + x**15",
+    "numerator": "-4725*t**3*x - 45*t*x**7 + x**10",
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0,
+      "stationary_spectrum": 0
+    },
+    "arcs": {
+      "t=h/3": {
+        "chart": "x",
+        "multiplicity": 24,
+        "B": 16,
+        "bound": 361,
+        "depth": 2,
+        "nodes": 25,
+        "U": "4175914*h**7*x**2/1708914965625 + 10025782*h**6*x**5/8544574828125 - 74371*h**5*x**8/113927664375 + 4937018*h**4*x**11/59812023796875 - 4214464*h**3*x**14/2093420832890625 + 5303584*h**2*x**17/3489034721484375 - 1221124*h*x**20/10467104164453125 + 6392*x**23/2093420832890625",
+        "V": "-h**8/1071875 + 2201378*h**7*x**3/1708914965625 + 460382*h**6*x**6/8544574828125 + 273073*h**5*x**9/2848191609375 + 2381366*h**4*x**12/299060118984375 - 26636704*h**3*x**15/10467104164453125 + 1513472*h**2*x**18/3489034721484375 - 1604644*h*x**21/52335520822265625 + 6392*x**24/10467104164453125",
+        "jet_bound": 346,
+        "old_equality": false,
+        "positive_depth": 2,
+        "positive_zooms": 24,
+        "M": 1,
+        "cancelled": "1",
+        "pair": [
+          "-1071875*h**8*x + 2143750*h**7*x**4 + 122500*h**6*x**7 + 159250*h**5*x**10 + 12250*h**4*x**13 - 4025*h**3*x**16 + 700*h**2*x**19 - 50*h*x**22 + x**25",
+          "-1071875*h**8 - 4287500*h**7*x**3 - 1715000*h**6*x**6 + 1041250*h**5*x**9 - 134750*h**4*x**12 + 2800*h**3*x**15 - 2450*h**2*x**18 + 190*h*x**21 - 5*x**24"
+        ],
+        "degree": 25,
+        "tree": {
+          "level": "0",
+          "chart": "x",
+          "center": [],
+          "modulus": null,
+          "copies": 1,
+          "incoming": 25,
+          "flux": 1,
+          "common": "x**24",
+          "initial": [
+            "x**25",
+            "-5*x**24"
+          ],
+          "reduced": [
+            "x",
+            "-5"
+          ],
+          "children": [
+            {
+              "level": "1/3",
+              "chart": "x",
+              "center": [],
+              "modulus": null,
+              "copies": 1,
+              "incoming": 24,
+              "flux": 0,
+              "common": "x**24 - 38*x**21 + 490*x**18 - 560*x**15 + 26950*x**12 - 208250*x**9 + 343000*x**6 + 857500*x**3 + 214375",
+              "initial": [
+                "0",
+                "-5*x**24 + 190*x**21 - 2450*x**18 + 2800*x**15 - 134750*x**12 + 1041250*x**9 - 1715000*x**6 - 4287500*x**3 - 1071875"
+              ],
+              "reduced": [
+                "0",
+                "-5"
+              ],
+              "children": [
+                {
+                  "level": "2/3",
+                  "chart": "x",
+                  "center": [
+                    [
+                      "1/3",
+                      "a"
+                    ]
+                  ],
+                  "modulus": "a**24 - 38*a**21 + 490*a**18 - 560*a**15 + 26950*a**12 - 208250*a**9 + 343000*a**6 + 857500*a**3 + 214375",
+                  "copies": 24,
+                  "incoming": 1,
+                  "flux": 1,
+                  "common": "1",
+                  "initial": [
+                    "-12*a**22 + 210*a**19 - 3465*a**16 - 14700*a**13 + 367500*a**10 - 220500*a**7 + 1286250*a**4 - 1286250*a",
+                    "x*(-120*a**23 + 3990*a**20 - 44100*a**17 + 42000*a**14 - 1617000*a**11 + 9371250*a**8 - 10290000*a**5 - 12862500*a**2)"
+                  ],
+                  "reduced": [
+                    "-12*a**22 + 210*a**19 - 3465*a**16 - 14700*a**13 + 367500*a**10 - 220500*a**7 + 1286250*a**4 - 1286250*a",
+                    "x*(-120*a**23 + 3990*a**20 - 44100*a**17 + 42000*a**14 - 1617000*a**11 + 9371250*a**8 - 10290000*a**5 - 12862500*a**2)"
+                  ],
+                  "children": [],
+                  "joint_orders": {
+                    "0": "1/3",
+                    "1": "0",
+                    "2": "0",
+                    "3": "0",
+                    "4": "0",
+                    "5": "0",
+                    "6": "0",
+                    "7": "0",
+                    "8": "0",
+                    "9": "0",
+                    "10": "0",
+                    "11": "0",
+                    "12": "0",
+                    "13": "0",
+                    "14": "0",
+                    "15": "0",
+                    "16": "0",
+                    "17": "0",
+                    "18": "0",
+                    "19": "0",
+                    "20": "0",
+                    "21": "0",
+                    "22": "0",
+                    "23": "0",
+                    "24": "0",
+                    "25": "1/3"
+                  }
+                }
+              ],
+              "joint_orders": {
+                "0": "8",
+                "1": "8",
+                "3": "7",
+                "4": "7",
+                "6": "6",
+                "7": "6",
+                "9": "5",
+                "10": "5",
+                "12": "4",
+                "13": "4",
+                "15": "3",
+                "16": "3",
+                "18": "2",
+                "19": "2",
+                "21": "1",
+                "22": "1",
+                "24": "0",
+                "25": "0"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

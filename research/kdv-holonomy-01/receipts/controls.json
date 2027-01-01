@@ -1,0 +1,129 @@
+{
+  "circle": {
+    "rank": 2,
+    "nodes": 128,
+    "support_ratio": 0.9999999999999996,
+    "retention": 0.9996145459856541,
+    "edge_max_condition": 1.0000000000000007,
+    "status": "admitted",
+    "unitary_error": 2.3209895999901632e-15,
+    "eigenphases": [
+      -1.256394798048755,
+      1.256394798048755
+    ],
+    "det_real": 1.0000000000000007,
+    "loss": 0.6907526085226289
+  },
+  "retrace": {
+    "rank": 2,
+    "nodes": 128,
+    "support_ratio": 0.9999999999999996,
+    "retention": 0.9996145459856541,
+    "edge_max_condition": 1.0000000000000007,
+    "status": "admitted",
+    "unitary_error": 3.273034326167172e-15,
+    "eigenphases": [
+      0.0,
+      0.0
+    ],
+    "det_real": 1.000000000000001,
+    "loss": -6.661338147750939e-16
+  },
+  "two_cycles": {
+    "nodes": 127,
+    "q": 0.0417691484158369,
+    "ordered_retention_delta": 2.220446049250313e-16,
+    "once": {
+      "rank": 2,
+      "nodes": 127,
+      "support_ratio": 0.9999999999999996,
+      "retention": 0.9996084531885631,
+      "edge_max_condition": 1.0000000000000009,
+      "status": "admitted",
+      "unitary_error": 1.3802023965765436e-14,
+      "eigenphases": [
+        -1.2563909674257077,
+        1.2563909674257077
+      ],
+      "det_real": 0.9999999999999958,
+      "loss": 0.6907489656727686
+    },
+    "twice": {
+      "rank": 2,
+      "nodes": 127,
+      "support_ratio": 0.9999999999999996,
+      "retention": 0.9996084531885626,
+      "edge_max_condition": 1.0000000000000009,
+      "status": "admitted",
+      "unitary_error": 4.957732124255473e-14,
+      "eigenphases": [
+        -0.5241346293576964,
+        0.5241346293576964
+      ],
+      "det_real": 1.000000000000019,
+      "loss": 0.1342426474173699
+    }
+  },
+  "matched_retention_error": 2.220446049250313e-16,
+  "constant_plane": {
+    "rank": 2,
+    "nodes": 128,
+    "support_ratio": 0.9999999999999992,
+    "retention": 0.9999999999999991,
+    "edge_max_condition": 1.0000000000000009,
+    "status": "admitted",
+    "unitary_error": 2.2881827828729225e-15,
+    "eigenphases": [
+      -2.286994588202962e-15,
+      2.286994588202962e-15
+    ],
+    "det_real": 1.0000000000000002,
+    "loss": 0.0
+  },
+  "reversal_error": 9.019494489765868e-16,
+  "orthogonal_gauge_error": 2.4361744019309673e-15,
+  "periodic_random_gauge_chord": {
+    "centered": 1.4770778842766148,
+    "fourier": 1.910163956262493,
+    "polar": 4.577566798522237e-16
+  },
+  "same_winding": [
+    {
+      "radius": ".05",
+      "phase": -0.015668791289724374,
+      "polar": -0.015668693703747006
+    },
+    {
+      "radius": ".5",
+      "phase": -1.2566370614359172,
+      "polar": -1.2566332764834782
+    },
+    {
+      "radius": ".9",
+      "phase": -2.8118122092903124,
+      "polar": -2.8118111860139434
+    },
+    {
+      "radius": "2",
+      "phase": -5.026548245743669,
+      "polar": 1.2566332764834793
+    }
+  ],
+  "missing_rank": {
+    "status": "rank_or_ambient_mismatch"
+  },
+  "collapsed": {
+    "rank": 2,
+    "nodes": 128,
+    "support_ratio": 9.999999999999995e-14,
+    "status": "unsupported"
+  },
+  "undersampled": {
+    "rank": 2,
+    "nodes": 6,
+    "support_ratio": 0.9999999999999998,
+    "retention": 0.84,
+    "edge_max_condition": 1.0000000000000004,
+    "status": "broken_cycle"
+  }
+}

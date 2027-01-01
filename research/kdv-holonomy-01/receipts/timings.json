@@ -1,0 +1,1498 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 26 Model 36 Stepping 0, AuthenticAMD",
+  "python": "3.12.10",
+  "rows": [
+    {
+      "case": "centered_pole",
+      "nodes": 16,
+      "method": "centered",
+      "total_us": 894.9,
+      "kernel_us": 17.36
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 16,
+      "method": "fourier",
+      "total_us": 642.9,
+      "kernel_us": 22.12
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 16,
+      "method": "polar",
+      "total_us": 375.4,
+      "kernel_us": 17.08
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 412.1,
+      "kernel_us": 17.44
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 429.4,
+      "kernel_us": 29.02
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 1017.9,
+      "kernel_us": 37.16
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 1085.2,
+      "kernel_us": 18.06
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 778.3,
+      "kernel_us": 27.06
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 2369.9,
+      "kernel_us": 47.66
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 2807.7,
+      "kernel_us": 27.74
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 1090.6,
+      "kernel_us": 27.3
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1024.4,
+      "kernel_us": 21.14
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 2647.9,
+      "kernel_us": 55.2
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 3468.5,
+      "kernel_us": 33.18
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 2225.7,
+      "kernel_us": 29.44
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 4495.3,
+      "kernel_us": 34.7
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 4686.7,
+      "kernel_us": 55.3
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 4686.1,
+      "kernel_us": 48.44
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 9622.8,
+      "kernel_us": 45.68
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 9297.8,
+      "kernel_us": 104.88
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 9710.5,
+      "kernel_us": 114.9
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 19565.6,
+      "kernel_us": 39.26
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 18081.4,
+      "kernel_us": 184.74
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 15647.2,
+      "kernel_us": 159.66
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 42948.2,
+      "kernel_us": 95.92
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 40683.7,
+      "kernel_us": 563.14
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 38607.2,
+      "kernel_us": 262.3
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 50929.1,
+      "kernel_us": 95.28
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 43096.2,
+      "kernel_us": 479.9
+    },
+    {
+      "case": "centered_pole",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 49828.0,
+      "kernel_us": 243.64
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 1062.8,
+      "kernel_us": 26.98
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 1315.1,
+      "kernel_us": 36.32
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 581.5,
+      "kernel_us": 28.04
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 1502.4,
+      "kernel_us": 26.74
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 1192.7,
+      "kernel_us": 36.64
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 885.6,
+      "kernel_us": 28.68
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1111.0,
+      "kernel_us": 18.16
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 920.8,
+      "kernel_us": 27.74
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1329.3,
+      "kernel_us": 20.56
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 1703.8,
+      "kernel_us": 26.26
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 1671.5,
+      "kernel_us": 51.98
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 3205.5,
+      "kernel_us": 36.4
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 5577.0,
+      "kernel_us": 31.22
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 3284.2,
+      "kernel_us": 42.12
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 3292.2,
+      "kernel_us": 31.56
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 5745.4,
+      "kernel_us": 26.1
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 5894.1,
+      "kernel_us": 67.48
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 6587.4,
+      "kernel_us": 44.62
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 11157.5,
+      "kernel_us": 49.08
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 13139.7,
+      "kernel_us": 174.12
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 12413.9,
+      "kernel_us": 101.46
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 24385.0,
+      "kernel_us": 81.48
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 23785.0,
+      "kernel_us": 252.28
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 23615.7,
+      "kernel_us": 163.42
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 46264.2,
+      "kernel_us": 96.12
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 62507.1,
+      "kernel_us": 889.8
+    },
+    {
+      "case": "offset_pole",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 70387.5,
+      "kernel_us": 407.64
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8,
+      "method": "centered",
+      "total_us": 496.1,
+      "kernel_us": 19.72
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8,
+      "method": "fourier",
+      "total_us": 343.1,
+      "kernel_us": 26.68
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8,
+      "method": "polar",
+      "total_us": 351.9,
+      "kernel_us": 18.68
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 16,
+      "method": "centered",
+      "total_us": 468.6,
+      "kernel_us": 16.7
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 16,
+      "method": "fourier",
+      "total_us": 400.4,
+      "kernel_us": 77.0
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 16,
+      "method": "polar",
+      "total_us": 1528.8,
+      "kernel_us": 27.14
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 784.7,
+      "kernel_us": 26.26
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 1168.8,
+      "kernel_us": 24.88
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 829.4,
+      "kernel_us": 17.56
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 523.5,
+      "kernel_us": 25.52
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 792.4,
+      "kernel_us": 39.78
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 2917.0,
+      "kernel_us": 18.92
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1416.1,
+      "kernel_us": 26.6
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 1869.2,
+      "kernel_us": 41.62
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1779.9,
+      "kernel_us": 30.62
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 3461.3,
+      "kernel_us": 29.76
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 2971.4,
+      "kernel_us": 59.6
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 3743.5,
+      "kernel_us": 38.92
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 5037.1,
+      "kernel_us": 21.72
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 6006.3,
+      "kernel_us": 70.48
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 4629.3,
+      "kernel_us": 36.42
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 7656.5,
+      "kernel_us": 36.9
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 9314.6,
+      "kernel_us": 97.52
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 8962.2,
+      "kernel_us": 54.2
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 18006.8,
+      "kernel_us": 52.3
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 17319.9,
+      "kernel_us": 200.74
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 15654.4,
+      "kernel_us": 122.28
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 35182.9,
+      "kernel_us": 70.16
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 34390.7,
+      "kernel_us": 334.46
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 31422.9,
+      "kernel_us": 303.56
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 52414.3,
+      "kernel_us": 147.82
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 48063.8,
+      "kernel_us": 449.62
+    },
+    {
+      "case": "no_pole_inside",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 46207.1,
+      "kernel_us": 241.44
+    },
+    {
+      "case": "cubic",
+      "nodes": 16,
+      "method": "centered",
+      "total_us": 466.5,
+      "kernel_us": 26.08
+    },
+    {
+      "case": "cubic",
+      "nodes": 16,
+      "method": "fourier",
+      "total_us": 503.7,
+      "kernel_us": 34.54
+    },
+    {
+      "case": "cubic",
+      "nodes": 16,
+      "method": "polar",
+      "total_us": 588.3,
+      "kernel_us": 26.64
+    },
+    {
+      "case": "cubic",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 783.2,
+      "kernel_us": 26.7
+    },
+    {
+      "case": "cubic",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 590.5,
+      "kernel_us": 22.78
+    },
+    {
+      "case": "cubic",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 523.3,
+      "kernel_us": 17.52
+    },
+    {
+      "case": "cubic",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 1061.6,
+      "kernel_us": 17.42
+    },
+    {
+      "case": "cubic",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 819.2,
+      "kernel_us": 27.44
+    },
+    {
+      "case": "cubic",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 1173.2,
+      "kernel_us": 28.76
+    },
+    {
+      "case": "cubic",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1687.6,
+      "kernel_us": 18.0
+    },
+    {
+      "case": "cubic",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 1144.2,
+      "kernel_us": 29.48
+    },
+    {
+      "case": "cubic",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 951.3,
+      "kernel_us": 20.96
+    },
+    {
+      "case": "cubic",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 3019.4,
+      "kernel_us": 97.96
+    },
+    {
+      "case": "cubic",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 1583.9,
+      "kernel_us": 33.36
+    },
+    {
+      "case": "cubic",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 1756.6,
+      "kernel_us": 24.34
+    },
+    {
+      "case": "cubic",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 3952.8,
+      "kernel_us": 21.7
+    },
+    {
+      "case": "cubic",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 2897.9,
+      "kernel_us": 42.38
+    },
+    {
+      "case": "cubic",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 3391.8,
+      "kernel_us": 31.84
+    },
+    {
+      "case": "cubic",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 7125.1,
+      "kernel_us": 81.76
+    },
+    {
+      "case": "cubic",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 7226.8,
+      "kernel_us": 64.06
+    },
+    {
+      "case": "cubic",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 7068.1,
+      "kernel_us": 44.8
+    },
+    {
+      "case": "cubic",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 12617.7,
+      "kernel_us": 53.16
+    },
+    {
+      "case": "cubic",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 11793.5,
+      "kernel_us": 112.34
+    },
+    {
+      "case": "cubic",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 12713.0,
+      "kernel_us": 110.28
+    },
+    {
+      "case": "cubic",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 23200.8,
+      "kernel_us": 52.56
+    },
+    {
+      "case": "cubic",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 22006.8,
+      "kernel_us": 215.44
+    },
+    {
+      "case": "cubic",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 26047.4,
+      "kernel_us": 132.46
+    },
+    {
+      "case": "cubic",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 50750.1,
+      "kernel_us": 103.1
+    },
+    {
+      "case": "cubic",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 50354.7,
+      "kernel_us": 1326.0
+    },
+    {
+      "case": "cubic",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 71674.9,
+      "kernel_us": 420.0
+    },
+    {
+      "case": "kp",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 866.4,
+      "kernel_us": 29.16
+    },
+    {
+      "case": "kp",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 1100.8,
+      "kernel_us": 60.86
+    },
+    {
+      "case": "kp",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 1172.8,
+      "kernel_us": 29.44
+    },
+    {
+      "case": "kp",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 1853.7,
+      "kernel_us": 29.36
+    },
+    {
+      "case": "kp",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 1236.8,
+      "kernel_us": 39.96
+    },
+    {
+      "case": "kp",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 1435.5,
+      "kernel_us": 27.92
+    },
+    {
+      "case": "kp",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1685.0,
+      "kernel_us": 19.3
+    },
+    {
+      "case": "kp",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 2014.2,
+      "kernel_us": 44.96
+    },
+    {
+      "case": "kp",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1652.4,
+      "kernel_us": 21.1
+    },
+    {
+      "case": "kp",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 3177.8,
+      "kernel_us": 27.8
+    },
+    {
+      "case": "kp",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 3624.7,
+      "kernel_us": 32.58
+    },
+    {
+      "case": "kp",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 1542.8,
+      "kernel_us": 24.4
+    },
+    {
+      "case": "kp",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 3161.1,
+      "kernel_us": 30.6
+    },
+    {
+      "case": "kp",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 3994.0,
+      "kernel_us": 42.92
+    },
+    {
+      "case": "kp",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 5481.8,
+      "kernel_us": 31.98
+    },
+    {
+      "case": "kp",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 9355.8,
+      "kernel_us": 43.36
+    },
+    {
+      "case": "kp",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 10392.1,
+      "kernel_us": 99.92
+    },
+    {
+      "case": "kp",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 9198.6,
+      "kernel_us": 68.5
+    },
+    {
+      "case": "kp",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 17001.5,
+      "kernel_us": 75.34
+    },
+    {
+      "case": "kp",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 13968.7,
+      "kernel_us": 141.54
+    },
+    {
+      "case": "kp",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 18129.2,
+      "kernel_us": 171.06
+    },
+    {
+      "case": "kp",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 32637.9,
+      "kernel_us": 51.6
+    },
+    {
+      "case": "kp",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 29293.0,
+      "kernel_us": 315.98
+    },
+    {
+      "case": "kp",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 30937.3,
+      "kernel_us": 273.16
+    },
+    {
+      "case": "kp",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 51041.5,
+      "kernel_us": 109.18
+    },
+    {
+      "case": "kp",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 47286.5,
+      "kernel_us": 613.06
+    },
+    {
+      "case": "kp",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 46195.1,
+      "kernel_us": 348.94
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8,
+      "method": "centered",
+      "total_us": 466.6,
+      "kernel_us": 27.26
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8,
+      "method": "fourier",
+      "total_us": 675.4,
+      "kernel_us": 32.74
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8,
+      "method": "polar",
+      "total_us": 375.1,
+      "kernel_us": 16.88
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 16,
+      "method": "centered",
+      "total_us": 291.9,
+      "kernel_us": 26.12
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 16,
+      "method": "fourier",
+      "total_us": 704.0,
+      "kernel_us": 28.82
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 16,
+      "method": "polar",
+      "total_us": 457.9,
+      "kernel_us": 25.22
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 1067.9,
+      "kernel_us": 27.18
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 1189.0,
+      "kernel_us": 36.5
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 709.3,
+      "kernel_us": 17.64
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 617.4,
+      "kernel_us": 17.48
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 1053.1,
+      "kernel_us": 24.38
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 581.6,
+      "kernel_us": 18.54
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1064.2,
+      "kernel_us": 30.12
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 1671.9,
+      "kernel_us": 29.52
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1051.6,
+      "kernel_us": 20.78
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 1763.6,
+      "kernel_us": 32.68
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 1825.0,
+      "kernel_us": 32.36
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 1595.2,
+      "kernel_us": 24.28
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 4630.9,
+      "kernel_us": 32.74
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 4736.6,
+      "kernel_us": 41.92
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 3784.5,
+      "kernel_us": 31.7
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 6175.5,
+      "kernel_us": 26.14
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 6419.9,
+      "kernel_us": 63.66
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 6233.8,
+      "kernel_us": 67.12
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 17035.8,
+      "kernel_us": 63.62
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 14794.7,
+      "kernel_us": 203.74
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 11791.1,
+      "kernel_us": 111.58
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 21097.6,
+      "kernel_us": 76.86
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 23403.5,
+      "kernel_us": 215.1
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 23534.7,
+      "kernel_us": 195.04
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 57353.0,
+      "kernel_us": 127.22
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 69768.6,
+      "kernel_us": 923.68
+    },
+    {
+      "case": "cubic_close",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 62734.3,
+      "kernel_us": 484.72
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8,
+      "method": "centered",
+      "total_us": 386.2,
+      "kernel_us": 16.72
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8,
+      "method": "fourier",
+      "total_us": 373.0,
+      "kernel_us": 21.34
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8,
+      "method": "polar",
+      "total_us": 242.5,
+      "kernel_us": 29.06
+    },
+    {
+      "case": "kp_close",
+      "nodes": 16,
+      "method": "centered",
+      "total_us": 804.4,
+      "kernel_us": 24.22
+    },
+    {
+      "case": "kp_close",
+      "nodes": 16,
+      "method": "fourier",
+      "total_us": 1162.4,
+      "kernel_us": 35.8
+    },
+    {
+      "case": "kp_close",
+      "nodes": 16,
+      "method": "polar",
+      "total_us": 1259.9,
+      "kernel_us": 29.76
+    },
+    {
+      "case": "kp_close",
+      "nodes": 32,
+      "method": "centered",
+      "total_us": 1206.5,
+      "kernel_us": 30.66
+    },
+    {
+      "case": "kp_close",
+      "nodes": 32,
+      "method": "fourier",
+      "total_us": 2205.4,
+      "kernel_us": 38.0
+    },
+    {
+      "case": "kp_close",
+      "nodes": 32,
+      "method": "polar",
+      "total_us": 1138.2,
+      "kernel_us": 32.14
+    },
+    {
+      "case": "kp_close",
+      "nodes": 64,
+      "method": "centered",
+      "total_us": 1116.9,
+      "kernel_us": 20.72
+    },
+    {
+      "case": "kp_close",
+      "nodes": 64,
+      "method": "fourier",
+      "total_us": 1266.9,
+      "kernel_us": 51.38
+    },
+    {
+      "case": "kp_close",
+      "nodes": 64,
+      "method": "polar",
+      "total_us": 1481.1,
+      "kernel_us": 30.22
+    },
+    {
+      "case": "kp_close",
+      "nodes": 128,
+      "method": "centered",
+      "total_us": 1584.1,
+      "kernel_us": 27.64
+    },
+    {
+      "case": "kp_close",
+      "nodes": 128,
+      "method": "fourier",
+      "total_us": 1880.7,
+      "kernel_us": 45.2
+    },
+    {
+      "case": "kp_close",
+      "nodes": 128,
+      "method": "polar",
+      "total_us": 1770.9,
+      "kernel_us": 32.8
+    },
+    {
+      "case": "kp_close",
+      "nodes": 256,
+      "method": "centered",
+      "total_us": 3228.2,
+      "kernel_us": 29.98
+    },
+    {
+      "case": "kp_close",
+      "nodes": 256,
+      "method": "fourier",
+      "total_us": 2682.5,
+      "kernel_us": 50.78
+    },
+    {
+      "case": "kp_close",
+      "nodes": 256,
+      "method": "polar",
+      "total_us": 2847.8,
+      "kernel_us": 42.6
+    },
+    {
+      "case": "kp_close",
+      "nodes": 512,
+      "method": "centered",
+      "total_us": 5128.7,
+      "kernel_us": 64.28
+    },
+    {
+      "case": "kp_close",
+      "nodes": 512,
+      "method": "fourier",
+      "total_us": 4899.4,
+      "kernel_us": 73.96
+    },
+    {
+      "case": "kp_close",
+      "nodes": 512,
+      "method": "polar",
+      "total_us": 5359.1,
+      "kernel_us": 48.8
+    },
+    {
+      "case": "kp_close",
+      "nodes": 1024,
+      "method": "centered",
+      "total_us": 8989.3,
+      "kernel_us": 26.68
+    },
+    {
+      "case": "kp_close",
+      "nodes": 1024,
+      "method": "fourier",
+      "total_us": 9378.1,
+      "kernel_us": 112.32
+    },
+    {
+      "case": "kp_close",
+      "nodes": 1024,
+      "method": "polar",
+      "total_us": 8963.8,
+      "kernel_us": 68.9
+    },
+    {
+      "case": "kp_close",
+      "nodes": 2048,
+      "method": "centered",
+      "total_us": 15405.5,
+      "kernel_us": 36.46
+    },
+    {
+      "case": "kp_close",
+      "nodes": 2048,
+      "method": "fourier",
+      "total_us": 14887.2,
+      "kernel_us": 226.22
+    },
+    {
+      "case": "kp_close",
+      "nodes": 2048,
+      "method": "polar",
+      "total_us": 16870.5,
+      "kernel_us": 136.7
+    },
+    {
+      "case": "kp_close",
+      "nodes": 4096,
+      "method": "centered",
+      "total_us": 36140.9,
+      "kernel_us": 72.34
+    },
+    {
+      "case": "kp_close",
+      "nodes": 4096,
+      "method": "fourier",
+      "total_us": 29553.6,
+      "kernel_us": 344.68
+    },
+    {
+      "case": "kp_close",
+      "nodes": 4096,
+      "method": "polar",
+      "total_us": 28177.2,
+      "kernel_us": 206.28
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8192,
+      "method": "centered",
+      "total_us": 61607.0,
+      "kernel_us": 101.38
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8192,
+      "method": "fourier",
+      "total_us": 57038.5,
+      "kernel_us": 575.7
+    },
+    {
+      "case": "kp_close",
+      "nodes": 8192,
+      "method": "polar",
+      "total_us": 56958.4,
+      "kernel_us": 266.8
+    }
+  ]
+}

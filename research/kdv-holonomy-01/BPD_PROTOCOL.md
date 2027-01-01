@@ -1,0 +1,23 @@
+# Bounded repeated-visit pilot
+
+Frozen after the physical controls passed and before calculating development-bank statistics. Input hashes, array shapes and root/variant keys were inspected for feasibility. This is a descriptive test of matched root identity. It cannot identify a causal mechanism, infer semantic progress, establish energy descent, or justify running extra visits.
+
+## Scope
+
+Use just two unsealed development files in the existing Centipede cache, named and hash-locked below. Read only hidden states, root indices and variant indices. No labels, logits, reserve files, model calls or training. Use every complete quartet at all five adjacent pairs of the six recorded visits. The [BPD schema](https://github.com/MoralityLabAI/BPD/blob/01866ef391e4165ff7431f982b7d8fb559db9db3/mechinterp/bpd/experiments/nk_river_01/SCHEMA.md) gives variant order. [Input manifest](https://github.com/MoralityLabAI/BPD/blob/01866ef391e4165ff7431f982b7d8fb559db9db3/mechinterp/bpd/experiments/beholder_gln_qual_01/receipts/beholder_gln_qual_01_receipt.json) supplies the hashes.
+
+| file | SHA-256 |
+|---|---|
+| nb43/nb43_full_train_dev_dev.npz | 9fb9c930a01ebce5471b2cb1238464d3466119ba2c4b083e5a72ee2a64c97a84 |
+| inky_ndif/inky_ndif_full_dev.npz | 2496bbd30637d6a05a0944d1a66bd665e2bd7f74e022b4a5e2d3101eba498b24 |
+
+For context A use the two raw columns (original, flip). For B use (rewrite, flip-rewrite). Form the square $A_v,A_{v+1},B_{v+1},B_v$ and close back to $A_v$. Reverse-side edges are coordinate comparisons, never inverse neural execution. Skip no boundary visits and never join the last visit directly to the first. A pure basis change on a constant plane must return identity. Test independent orthogonal frame changes and the reverse traversal on any admitted true squares.
+
+## Frozen gates and comparisons
+
+1. Each pair requires $\sigma_2/\sigma_1\ge0.01$ as a numerical support proxy for stored FP16 columns. Require all four edge worst squared singular values $\ge0.95$ as in the physical test. Do not reduce rank or lower thresholds. Report orientation first and $D=(1-\operatorname{tr}H/2)/2$ in $[0,1]$ only on admitted squares. These gates alone cannot certify a model effect.
+2. Split by parity of sorted root position into two folds. For each held-out A compare the paired B against **every other B within its fold** at exactly the same visits. This preserves variant roles and both B visits together. Average over alternatives within root, then equally over roots and visit pairs. Compare static centered two-sample PCA by the mean squared alignment of first axes across contexts at both visits. Compare edge spectra by minimum squared retention. As an additional clock-only control, any score constant within a visit pair ties. Record mean paired and mismatched scores and paired win fraction with half credit for ties. No independence assumption across visits or significance claim.
+3. Compare the fitted Jacobian following the [BPD transition baseline](https://github.com/MoralityLabAI/BPD/blob/01866ef391e4165ff7431f982b7d8fb559db9db3/mechinterp/bpd/experiments/beholder_gln_qual_01/gln_diagnostics.py). Use the other fold only. Pool raw flip contrasts of both contexts and all visits, center and take 16 PCA directions. For each clock fit an affine ridge transition between successive PCA coordinates, regularizer $10^{-3}$ times mean Gram diagonal. Apply its constant Jacobian to the held-out raw contrast coordinates (no intercept on a vector) and compare squared cosines of the images across A and B. This is the Jacobian of the empirical map. The banks have no neural JVPs. No attribution to the exact network derivative is allowed.
+4. Compare identity return $1-D$ only when the paired and mismatched cycles both qualify. Require at least 20 distinct roots contributing such comparisons per bank to summarize a contrast. Report availability even if zero. A positive geometric claim would additionally require independent recaptures or a calibrated flat null matched for rank, four edge retentions, clock and measurement noise, plus out-of-sample incremental value over the baselines. Those claims are outside the pilot.
+
+The [TGR study](https://github.com/patrickdugan/TranscendgramReals/pull/11) (722b0a6) motivates keeping visit boundaries and avoiding spectral sufficiency assumptions. [NK-SPIRAL-05](https://github.com/MoralityLabAI/BPD/pull/476) (41971fa) motivates matched budgets and preterminal controls. [Positive-scalar EBR](https://github.com/MoralityLabAI/BPD/pull/477) (b981a86) motivates separating a fitted linear diagnostic from an actual nonlinear update. None supplies a closed-loop transport result here.

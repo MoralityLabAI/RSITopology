@@ -1,0 +1,330 @@
+{
+  "nb43": {
+    "file": "nb43/nb43_full_train_dev_dev.npz",
+    "sha256": "9fb9c930a01ebce5471b2cb1238464d3466119ba2c4b083e5a72ee2a64c97a84",
+    "roots": 100,
+    "totals": {
+      "pairs": 500,
+      "supported": 480,
+      "admitted": 0,
+      "mismatches": 24500,
+      "mismatched_admitted": 0
+    },
+    "visits": [
+      {
+        "fold": 0,
+        "visit": 0,
+        "pairs": 50,
+        "supported": 32,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0006477226795293296
+      },
+      {
+        "fold": 0,
+        "visit": 1,
+        "pairs": 50,
+        "supported": 49,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0009575412599377952
+      },
+      {
+        "fold": 0,
+        "visit": 2,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.002124994472802206
+      },
+      {
+        "fold": 0,
+        "visit": 3,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.003383210707368259
+      },
+      {
+        "fold": 0,
+        "visit": 4,
+        "pairs": 50,
+        "supported": 49,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.000709130045180672
+      },
+      {
+        "fold": 1,
+        "visit": 0,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.005277319924986179
+      },
+      {
+        "fold": 1,
+        "visit": 1,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00597684923720642
+      },
+      {
+        "fold": 1,
+        "visit": 2,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.003494284740899669
+      },
+      {
+        "fold": 1,
+        "visit": 3,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0032146444912790188
+      },
+      {
+        "fold": 1,
+        "visit": 4,
+        "pairs": 50,
+        "supported": 50,
+        "admitted": 0,
+        "mismatches": 2450,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0005126668722103568
+      }
+    ],
+    "paired_returns": [],
+    "qr_discrepancy": 4.128641872824801e-16,
+    "edge_hits_supported": {
+      "A_time": 0,
+      "context_next": 0,
+      "B_time": 0,
+      "context_now": 0
+    },
+    "maximum_supported_minimum": 0.08104830246551219,
+    "max_gauge_error": null,
+    "max_reverse_error": null,
+    "measures": {
+      "clock": {
+        "roots": 100,
+        "root_visits": 500,
+        "paired": 0.0,
+        "mismatched": 0.0,
+        "win_fraction": 0.5,
+        "status": "descriptive"
+      },
+      "PCA": {
+        "roots": 100,
+        "root_visits": 500,
+        "paired": 0.016448599454101275,
+        "mismatched": 0.01697932370015657,
+        "win_fraction": 0.4999183673469389,
+        "status": "descriptive"
+      },
+      "fitted_Jacobian": {
+        "roots": 100,
+        "root_visits": 500,
+        "paired": 0.2021273849723818,
+        "mismatched": 0.21272708085405762,
+        "win_fraction": 0.46689795918367366,
+        "status": "descriptive"
+      },
+      "retention": {
+        "roots": 100,
+        "root_visits": 480,
+        "paired": 0.005957101725993752,
+        "mismatched": 0.006612387795299374,
+        "win_fraction": 0.4862108843537416,
+        "status": "descriptive"
+      },
+      "return": {
+        "roots": 0,
+        "root_visits": 0,
+        "status": "unavailable"
+      }
+    }
+  },
+  "inky": {
+    "file": "inky_ndif/inky_ndif_full_dev.npz",
+    "sha256": "2496bbd30637d6a05a0944d1a66bd665e2bd7f74e022b4a5e2d3101eba498b24",
+    "roots": 32,
+    "totals": {
+      "pairs": 160,
+      "supported": 160,
+      "admitted": 0,
+      "mismatches": 2400,
+      "mismatched_admitted": 0
+    },
+    "visits": [
+      {
+        "fold": 0,
+        "visit": 0,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 6.608061039773224e-05
+      },
+      {
+        "fold": 0,
+        "visit": 1,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0001051944735565956
+      },
+      {
+        "fold": 0,
+        "visit": 2,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00012275785078974733
+      },
+      {
+        "fold": 0,
+        "visit": 3,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 7.155712151427888e-05
+      },
+      {
+        "fold": 0,
+        "visit": 4,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00028362368711554013
+      },
+      {
+        "fold": 1,
+        "visit": 0,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0002524095338391749
+      },
+      {
+        "fold": 1,
+        "visit": 1,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.0001863773968196732
+      },
+      {
+        "fold": 1,
+        "visit": 2,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00036846257800270067
+      },
+      {
+        "fold": 1,
+        "visit": 3,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00037369918123220027
+      },
+      {
+        "fold": 1,
+        "visit": 4,
+        "pairs": 16,
+        "supported": 16,
+        "admitted": 0,
+        "mismatches": 240,
+        "mismatched_admitted": 0,
+        "paired_median_retention": 0.00047169841979876237
+      }
+    ],
+    "paired_returns": [],
+    "qr_discrepancy": 5.0306980803327406e-17,
+    "edge_hits_supported": {
+      "A_time": 0,
+      "context_next": 0,
+      "B_time": 0,
+      "context_now": 0
+    },
+    "maximum_supported_minimum": 0.004533625101809237,
+    "max_gauge_error": null,
+    "max_reverse_error": null,
+    "measures": {
+      "clock": {
+        "roots": 32,
+        "root_visits": 160,
+        "paired": 0.0,
+        "mismatched": 0.0,
+        "win_fraction": 0.5,
+        "status": "descriptive"
+      },
+      "PCA": {
+        "roots": 32,
+        "root_visits": 160,
+        "paired": 0.015578246221821988,
+        "mismatched": 0.017193358059352338,
+        "win_fraction": 0.4904166666666666,
+        "status": "descriptive"
+      },
+      "fitted_Jacobian": {
+        "roots": 32,
+        "root_visits": 160,
+        "paired": 0.17069624480927417,
+        "mismatched": 0.21180132190584822,
+        "win_fraction": 0.45416666666666666,
+        "status": "descriptive"
+      },
+      "retention": {
+        "roots": 32,
+        "root_visits": 160,
+        "paired": 0.0005384098677276316,
+        "mismatched": 0.0005232361716091607,
+        "win_fraction": 0.48250000000000004,
+        "status": "descriptive"
+      },
+      "return": {
+        "roots": 0,
+        "root_visits": 0,
+        "status": "unavailable"
+      }
+    }
+  }
+}

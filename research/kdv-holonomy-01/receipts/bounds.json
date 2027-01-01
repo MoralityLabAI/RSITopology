@@ -1,0 +1,72 @@
+[
+  {
+    "N": 16,
+    "p": "1/5",
+    "retention_lower": "4779/4900",
+    "chord_error_upper": "90508/5081475",
+    "identity_distance_lower": "4990967/5081475"
+  },
+  {
+    "N": 32,
+    "p": "1/5",
+    "retention_lower": "19479/19600",
+    "chord_error_upper": "90508/20516475",
+    "identity_distance_lower": "20425967/20516475"
+  },
+  {
+    "N": 64,
+    "p": "1/5",
+    "retention_lower": "78279/78400",
+    "chord_error_upper": "90508/82256475",
+    "identity_distance_lower": "82165967/82256475"
+  },
+  {
+    "N": 128,
+    "p": "1/5",
+    "retention_lower": "313479/313600",
+    "chord_error_upper": "5324/19365675",
+    "identity_distance_lower": "19360351/19365675"
+  },
+  {
+    "N": 256,
+    "p": "1/5",
+    "retention_lower": "1254279/1254400",
+    "chord_error_upper": "90508/1317056475",
+    "identity_distance_lower": "1316965967/1317056475"
+  },
+  {
+    "N": 512,
+    "p": "1/5",
+    "retention_lower": "5017479/5017600",
+    "chord_error_upper": "90508/5268416475",
+    "identity_distance_lower": "5268325967/5268416475"
+  },
+  {
+    "N": 1024,
+    "p": "1/5",
+    "retention_lower": "20070279/20070400",
+    "chord_error_upper": "90508/21073856475",
+    "identity_distance_lower": "21073765967/21073856475"
+  },
+  {
+    "N": 2048,
+    "p": "1/5",
+    "retention_lower": "80281479/80281600",
+    "chord_error_upper": "5324/4958565675",
+    "identity_distance_lower": "4958560351/4958565675"
+  },
+  {
+    "N": 4096,
+    "p": "1/5",
+    "retention_lower": "321126279/321126400",
+    "chord_error_upper": "90508/337182656475",
+    "identity_distance_lower": "337182565967/337182656475"
+  },
+  {
+    "N": 8192,
+    "p": "1/5",
+    "retention_lower": "1284505479/1284505600",
+    "chord_error_upper": "90508/1348730816475",
+    "identity_distance_lower": "1348730725967/1348730816475"
+  }
+]
