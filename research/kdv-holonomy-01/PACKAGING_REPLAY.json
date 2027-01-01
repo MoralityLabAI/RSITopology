@@ -1,0 +1,19 @@
+{
+  "schema": "kdv-holonomy-packaging-replay/v1",
+  "source_commit": "347914919fdb41df4728555ee88d570ddab860cc",
+  "published_source_commit": "b2bc6bfff489c2cb32d8029b6f3cef705a17e407",
+  "source_blobs": 113,
+  "matching_staged_blobs": 113,
+  "python": "3.12.10",
+  "command": "python -B -m pytest -p no:cacheprovider -q",
+  "threads": {
+    "OMP_NUM_THREADS": 2,
+    "OPENBLAS_NUM_THREADS": 2
+  },
+  "test_exit_code": 0,
+  "passed": 46,
+  "failed": 0,
+  "wall_seconds": 124.47,
+  "scope": "CPU-only replay from isolated published copy. Existing dependencies available; pinned package versions and Lean build not independently replayed. The source Lean receipt reports 93 checked theorems with documented conditional/analytic scope.",
+  "date": "2027-01-01"
+}
