@@ -1,5 +1,17 @@
 # KDV-HOLONOMY-01
 
+The follow-up [KDV-HOLONOMY-02](higher/README.md) shows where the square law breaks down in higher rational collisions. It includes the six-pole counterexample, a general local concentration theorem and its Lean verification.
+
+The next study [KDV-HOLONOMY-03](newton/README.md) resolves the full projected flux hierarchy along convergent Puiseux paths. It gives a three-scale KP collision and a pair of identical Newton polygons with different flux distributions.
+
+The [KDV-HOLONOMY-04 Lean certificate](resolution/README.md) proves termination and completeness, gives a sharp bound on Newton depth and rules out positive limiting mass in the annuli between scales.
+
+[KDV-HOLONOMY-05](physical/README.md) tests sharpness on fixed rational waves. A transverse KP collision attains arbitrary depth with a simple hole. Multiple first-jet holes obey a stricter bound, and fixed zero-energy KdV time collisions take exactly two zooms under the stated assumptions.
+
+[KDV-HOLONOMY-06](orbits/README.md) rules out nontrivial equality in the 05 bound for every finite first-jet hole of multiplicity at least three. The new coefficient of the Bézout exponent is optimal across varying KP solutions.
+
+[KDV-HOLONOMY-07](fixed/README.md) attains the optimal depth growth rate of two with one fixed rational KP field and wave at a fourfold hole. It also gives a fixed-field obstruction at other multiplicities under the stated hypotheses.
+
 ## Verdict
 
 **The chosen projection has genuine curvature. The tested poles have trivial wave monodromy.** These statements coexist. The recorded geometric phase requires a specified auxiliary mode, a metric on its value and derivative, and a comparison of the resulting lines in a fixed ambient space. The calculation neither identifies an intrinsic phase of the KdV field nor establishes a transformer effect.

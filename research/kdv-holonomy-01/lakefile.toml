@@ -1,6 +1,6 @@
 name = "singularity"
 version = "0.1.0"
-defaultTargets = ["Transport"]
+defaultTargets = ["Transport","Concentration","Hierarchy","Resolution","NoEscape","Descent","Sharp","Visibility","Certification","Compactification","Physical","Waves","OrbitDepth","KPFamilies","FixedKP","FixedGap"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,48 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 
 [[lean_lib]]
 name = "Transport"
+
+[[lean_lib]]
+name = "Concentration"
+
+[[lean_lib]]
+name = "Hierarchy"
+
+[[lean_lib]]
+name = "Resolution"
+
+[[lean_lib]]
+name = "NoEscape"
+
+[[lean_lib]]
+name = "Descent"
+
+[[lean_lib]]
+name = "Sharp"
+
+[[lean_lib]]
+name = "Visibility"
+
+[[lean_lib]]
+name = "Certification"
+
+[[lean_lib]]
+name = "Compactification"
+
+[[lean_lib]]
+name = "Physical"
+
+[[lean_lib]]
+name = "Waves"
+
+[[lean_lib]]
+name = "OrbitDepth"
+
+[[lean_lib]]
+name = "KPFamilies"
+
+[[lean_lib]]
+name = "FixedKP"
+
+[[lean_lib]]
+name = "FixedGap"

@@ -1,0 +1,1385 @@
+[
+  {
+    "label": "KdV 6 simple",
+    "case": "kdv3",
+    "order": 1,
+    "metric": 1,
+    "scale_exponent": 2.0,
+    "slope": 2.0000000000000004,
+    "fitted_prefactor": 0.24087312099976205,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 2.408731209997345e-13,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.5000000000000002,
+        "mass_at_s2": "0.9451618418607885",
+        "retention": 0.9999623508933602,
+        "polar": 3.1415926535897922,
+        "eigenphases": [
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 1.3322676295501877e-15,
+        "reverse_delta": 0.0
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 2.4087312099974834e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999856,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195451,
+        "polar": -3.1415926535897842,
+        "eigenphases": [
+          -3.1415926535897847,
+          3.1415926535897847
+        ],
+        "gauge_delta": 1.3322676295501878e-15,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 2.4087312099974833e-25,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999856,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195711,
+        "polar": -3.1415926535897842,
+        "eigenphases": [
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "gauge_delta": 3.1086244689504383e-15,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 4.440892098500626e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 2.408731209997503e-31,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.5000000000000027,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195709,
+        "polar": 3.141592653589777,
+        "eigenphases": [
+          -3.141592653589776,
+          3.141592653589776
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 0.0
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 2.4087312099974634e-37,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999445,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195711,
+        "polar": -3.1415926535897576,
+        "eigenphases": [
+          -3.141592653589759,
+          3.141592653589759
+        ],
+        "gauge_delta": 4.440892098500626e-16,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 4.440892098500626e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 2.4087312099974635e-43,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999445,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195709,
+        "polar": -3.141592653589758,
+        "eigenphases": [
+          -3.1415926535897585,
+          3.1415926535897585
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 2.4087312099974636e-49,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999445,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195706,
+        "polar": -3.14159265358976,
+        "eigenphases": [
+          -3.14159265358976,
+          3.14159265358976
+        ],
+        "gauge_delta": 1.3322676295501878e-15,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 2.4087312099974634e-55,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999445,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195709,
+        "polar": -3.1415926535897585,
+        "eigenphases": [
+          -3.141592653589758,
+          3.141592653589758
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 0.0,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 2.4087312099974636e-61,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999445,
+        "mass_at_s2": "0.9451618418607766",
+        "retention": 0.9999623509195711,
+        "polar": -3.141592653589758,
+        "eigenphases": [
+          -3.1415926535897585,
+          3.1415926535897585
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 4.440892098500626e-16
+      }
+    ]
+  },
+  {
+    "label": "KdV 6 double",
+    "case": "kdv3",
+    "order": 2,
+    "metric": 1,
+    "scale_exponent": 1.5,
+    "slope": 1.5000000000000002,
+    "fitted_prefactor": 0.4082482904638765,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 4.0824829046386293e-10,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999996,
+        "mass_at_s2": "7.1999999997408e-11",
+        "retention": 0.9998494093480952,
+        "polar": 2.750252849041038e-15,
+        "eigenphases": [
+          -2.2820417545748864e-15,
+          2.2820417545748864e-15
+        ],
+        "gauge_delta": 3.1081024026740646e-16,
+        "unitary_delta": 1.9458316542660525e-17,
+        "reverse_delta": 1.6998983849699738e-16
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 1.2909944487358054e-14,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999996,
+        "mass_at_s2": "7.2e-17",
+        "retention": 0.999849409348101,
+        "polar": 4.01260273246473e-15,
+        "eigenphases": [
+          -2.9738645403963057e-15,
+          2.9738645403963057e-15
+        ],
+        "gauge_delta": 9.507238786897804e-16,
+        "unitary_delta": 3.781498632968912e-16,
+        "reverse_delta": 9.366709979201557e-17
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 4.0824829046386624e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000158,
+        "mass_at_s2": "7.2e-23",
+        "retention": 0.999849409348101,
+        "polar": -9.820523826861857e-14,
+        "eigenphases": [
+          -9.910862752700805e-14,
+          9.910862752700805e-14
+        ],
+        "gauge_delta": 1.842914157770831e-15,
+        "unitary_delta": 3.9586483534469514e-16,
+        "reverse_delta": 7.285329175296469e-17
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 1.2909944487358054e-23,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999996,
+        "mass_at_s2": "7.2e-29",
+        "retention": 0.999849409348101,
+        "polar": 4.14963517610494e-15,
+        "eigenphases": [
+          -3.869887756454408e-15,
+          3.869887756454408e-15
+        ],
+        "gauge_delta": 1.8044235123861295e-15,
+        "unitary_delta": 9.36778107540232e-17,
+        "reverse_delta": 1.9253850063345377e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 4.082482904638629e-28,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "7.2e-35",
+        "retention": 0.9998494093481012,
+        "polar": 5.6587305676463264e-15,
+        "eigenphases": [
+          -5.343506992931577e-15,
+          5.343506992931577e-15
+        ],
+        "gauge_delta": 1.2725738803241928e-16,
+        "unitary_delta": 1.032075956103853e-15,
+        "reverse_delta": 1.4223648344664962e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 1.2909944487358054e-32,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999997,
+        "mass_at_s2": "7.2e-41",
+        "retention": 0.999849409348101,
+        "polar": 7.160580774231446e-17,
+        "eigenphases": [
+          0.0,
+          0.0
+        ],
+        "gauge_delta": 5.915298230042994e-16,
+        "unitary_delta": 1.0390286958854574e-15,
+        "reverse_delta": 2.0468313242314526e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 4.082482904638629e-37,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "7.2e-47",
+        "retention": 0.999849409348101,
+        "polar": 2.3716763246598303e-15,
+        "eigenphases": [
+          -1.5954024616071787e-15,
+          1.5954024616071787e-15
+        ],
+        "gauge_delta": 5.80788034800464e-16,
+        "unitary_delta": 3.4517431205332295e-16,
+        "reverse_delta": 4.0242462789114553e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 1.2909944487358052e-41,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "7.2e-53",
+        "retention": 0.999849409348101,
+        "polar": 4.6353228734413395e-15,
+        "eigenphases": [
+          -2.1124721178850937e-15,
+          2.1124721178850937e-15
+        ],
+        "gauge_delta": 2.1022762578851343e-15,
+        "unitary_delta": 1.8386761324266316e-15,
+        "reverse_delta": 4.492600717987296e-16
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 4.082482904638629e-46,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999993,
+        "mass_at_s2": "7.2e-59",
+        "retention": 0.999849409348101,
+        "polar": 6.515619045899663e-15,
+        "eigenphases": [
+          -6.000342052946162e-15,
+          6.000342052946162e-15
+        ],
+        "gauge_delta": 8.378139207915487e-16,
+        "unitary_delta": 8.672049922031499e-17,
+        "reverse_delta": 1.5385847762825882e-15
+      }
+    ]
+  },
+  {
+    "label": "KdV 21 double",
+    "case": "kdv6",
+    "order": 2,
+    "metric": 1,
+    "scale_exponent": 1.5,
+    "slope": 1.5000000000000009,
+    "fitted_prefactor": 0.28867513459483823,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 2.8867513459481516e-10,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000158,
+        "mass_at_s2": "2.87999999958528e-10",
+        "retention": 0.999849409348099,
+        "polar": -9.965019594675862e-14,
+        "eigenphases": [
+          -1.0069480486743395e-13,
+          1.0069480486743395e-13
+        ],
+        "gauge_delta": 1.8165998424765487e-15,
+        "unitary_delta": 1.2263642016838486e-15,
+        "reverse_delta": 9.453527138323594e-16
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 9.12870929175284e-15,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000155,
+        "mass_at_s2": "2.88e-16",
+        "retention": 0.9998494093481007,
+        "polar": -9.521826715262253e-14,
+        "eigenphases": [
+          -9.518982548782067e-14,
+          9.518982548782067e-14
+        ],
+        "gauge_delta": 2.5517424914738504e-15,
+        "unitary_delta": 1.1569840142840671e-15,
+        "reverse_delta": 9.366762227798598e-17
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 2.8867513459481515e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000158,
+        "mass_at_s2": "2.88e-22",
+        "retention": 0.9998494093481012,
+        "polar": -9.932231384634473e-14,
+        "eigenphases": [
+          -9.968411794499544e-14,
+          9.968411794499544e-14
+        ],
+        "gauge_delta": 1.133358077443654e-16,
+        "unitary_delta": 2.983456604638445e-16,
+        "reverse_delta": 6.383299092091735e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 9.128709291752766e-24,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "2.88e-28",
+        "retention": 0.999849409348101,
+        "polar": 6.5863647826500164e-15,
+        "eigenphases": [
+          -4.461660218482273e-15,
+          4.461660218482273e-15
+        ],
+        "gauge_delta": 9.343555579861498e-16,
+        "unitary_delta": 3.0391835190860707e-16,
+        "reverse_delta": 1.9600951504326497e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 2.886751345948128e-28,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "2.88e-34",
+        "retention": 0.9998494093481012,
+        "polar": 4.9267329055377165e-15,
+        "eigenphases": [
+          -4.510772070994418e-15,
+          4.510772070994418e-15
+        ],
+        "gauge_delta": 7.148451562230683e-16,
+        "unitary_delta": 8.153239523540628e-17,
+        "reverse_delta": 1.3876742835915842e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 9.128709291752766e-33,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999993,
+        "mass_at_s2": "2.88e-40",
+        "retention": 0.999849409348101,
+        "polar": 2.0889389955929206e-15,
+        "eigenphases": [
+          -7.985458061918796e-16,
+          7.985458061918796e-16
+        ],
+        "gauge_delta": 2.2451339656726135e-15,
+        "unitary_delta": 2.5499416249259325e-16,
+        "reverse_delta": 2.220297140754801e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 2.886751345948128e-37,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999993,
+        "mass_at_s2": "2.88e-46",
+        "retention": 0.9998494093481012,
+        "polar": 2.142709022895317e-15,
+        "eigenphases": [
+          -2.322198063104101e-15,
+          2.322198063104101e-15
+        ],
+        "gauge_delta": 2.0445646976560045e-15,
+        "unitary_delta": 6.521992066202757e-16,
+        "reverse_delta": 1.6131739671049706e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 9.128709291752765e-42,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999992,
+        "mass_at_s2": "2.88e-52",
+        "retention": 0.9998494093481012,
+        "polar": 4.506959867293406e-15,
+        "eigenphases": [
+          -3.580146500617872e-15,
+          3.580146500617872e-15
+        ],
+        "gauge_delta": 2.5973655919989205e-15,
+        "unitary_delta": 1.318353267726204e-16,
+        "reverse_delta": 9.193433563835798e-17
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 2.886751345948128e-46,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999993,
+        "mass_at_s2": "2.88e-58",
+        "retention": 0.999849409348101,
+        "polar": 5.7437252256518445e-15,
+        "eigenphases": [
+          -5.483535268030135e-15,
+          5.483535268030135e-15
+        ],
+        "gauge_delta": 2.605400543716972e-15,
+        "unitary_delta": 2.3937995312948494e-16,
+        "reverse_delta": 4.457908860897493e-16
+      }
+    ]
+  },
+  {
+    "label": "KP 4 double",
+    "case": "kp4",
+    "order": 2,
+    "metric": 1,
+    "scale_exponent": 1.5,
+    "slope": 1.5000000000000004,
+    "fitted_prefactor": 0.7071067811866006,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 7.071066044098413e-10,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000038,
+        "mass_at_s2": "8.000000000016e-12",
+        "retention": 0.9998491966732046,
+        "polar": -2.3661044537187734e-10,
+        "eigenphases": [
+          -2.3660901015093876e-10,
+          2.3660901015093876e-10
+        ],
+        "gauge_delta": 7.317326911914979e-16,
+        "unitary_delta": 1.5923580492524747e-15,
+        "reverse_delta": 1.2714580083188916e-15
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 2.236067976940768e-14,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999958,
+        "mass_at_s2": "8.0e-18",
+        "retention": 0.9998494026142665,
+        "polar": -2.0961909100685858e-13,
+        "eigenphases": [
+          -2.1044153699085338e-13,
+          2.1044153699085338e-13
+        ],
+        "gauge_delta": 1.3279429673490127e-15,
+        "unitary_delta": 6.886372883080186e-16,
+        "reverse_delta": 1.0025945494197805e-15
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 7.071067811863739e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000089,
+        "mass_at_s2": "8.0e-24",
+        "retention": 0.9998494091351513,
+        "polar": -5.684396485765044e-14,
+        "eigenphases": [
+          -5.6137996619532526e-14,
+          5.6137996619532526e-14
+        ],
+        "gauge_delta": 1.1986382332585616e-16,
+        "unitary_delta": 1.578424637298635e-16,
+        "reverse_delta": 7.337326470625365e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 2.2360679774997712e-23,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999839,
+        "mass_at_s2": "8.0e-30",
+        "retention": 0.9998494093413675,
+        "polar": 1.029595381343244e-13,
+        "eigenphases": [
+          -1.0306592669525782e-13,
+          1.0306592669525782e-13
+        ],
+        "gauge_delta": 1.8717692204772823e-15,
+        "unitary_delta": 2.515158332822914e-16,
+        "reverse_delta": 7.78830493594339e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 7.0710678118654745e-28,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999998,
+        "mass_at_s2": "8.0e-36",
+        "retention": 0.9998494093478891,
+        "polar": 1.7423790036990038e-15,
+        "eigenphases": [
+          -1.0007415106216943e-15,
+          1.0007415106216943e-15
+        ],
+        "gauge_delta": 1.410045703561166e-15,
+        "unitary_delta": 9.401524620492785e-16,
+        "reverse_delta": 1.0754292827756307e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 2.2360679774997713e-32,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999836,
+        "mass_at_s2": "8.0e-42",
+        "retention": 0.9998494093480945,
+        "polar": 1.0101525023751219e-13,
+        "eigenphases": [
+          -1.0021953787347622e-13,
+          1.0021953787347622e-13
+        ],
+        "gauge_delta": 2.3948240956744696e-15,
+        "unitary_delta": 4.353937786826546e-16,
+        "reverse_delta": 8.135237875125985e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 7.071067811865474e-37,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999998,
+        "mass_at_s2": "8.0e-48",
+        "retention": 0.999849409348101,
+        "polar": -2.7770460254046155e-17,
+        "eigenphases": [
+          0.0,
+          0.0
+        ],
+        "gauge_delta": 9.65231865230529e-16,
+        "unitary_delta": 8.707764545371753e-16,
+        "reverse_delta": 4.2671049531185653e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 2.2360679774997894e-41,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999998,
+        "mass_at_s2": "8.0e-54",
+        "retention": 0.9998494093481007,
+        "polar": 3.010068540318443e-15,
+        "eigenphases": [
+          -1.3653937842860266e-15,
+          1.3653937842860266e-15
+        ],
+        "gauge_delta": 1.3404170604818815e-15,
+        "unitary_delta": 7.04252013726035e-16,
+        "reverse_delta": 5.446624175526727e-16
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 7.071067811865476e-46,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0,
+        "mass_at_s2": "8.0e-60",
+        "retention": 0.999849409348101,
+        "polar": 1.0533887595420337e-15,
+        "eigenphases": [
+          0.0,
+          0.0
+        ],
+        "gauge_delta": 1.2715265837841068e-15,
+        "unitary_delta": 5.221187190327297e-16,
+        "reverse_delta": 6.365951857331788e-16
+      }
+    ]
+  },
+  {
+    "label": "KP 4 metric x4",
+    "case": "kp4",
+    "order": 2,
+    "metric": 4,
+    "scale_exponent": 1.5,
+    "slope": 1.5000000000000009,
+    "fitted_prefactor": 0.35355339059329766,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 3.535533684961855e-10,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999944,
+        "mass_at_s2": "1.27999999992576e-10",
+        "retention": 0.9998493029415088,
+        "polar": -5.911181106499296e-11,
+        "eigenphases": [
+          -5.911159060823975e-11,
+          5.911159060823975e-11
+        ],
+        "gauge_delta": 8.063939981715633e-16,
+        "unitary_delta": 3.6772892131252685e-16,
+        "reverse_delta": 8.343394265365513e-16
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 1.11803398868001e-14,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999863,
+        "mass_at_s2": "1.28e-16",
+        "retention": 0.9998494059811148,
+        "polar": 2.943420076669896e-14,
+        "eigenphases": [
+          -2.9122411237087104e-14,
+          2.9122411237087104e-14
+        ],
+        "gauge_delta": 9.65283963912376e-16,
+        "unitary_delta": 8.709925503046454e-17,
+        "reverse_delta": 5.984362357872771e-16
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 3.5355339059325345e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.00000000000001,
+        "mass_at_s2": "1.28e-22",
+        "retention": 0.9998494092416264,
+        "polar": -6.361755458416345e-14,
+        "eigenphases": [
+          -6.473845068065526e-14,
+          6.473845068065526e-14
+        ],
+        "gauge_delta": 1.2608309384550611e-15,
+        "unitary_delta": 5.200045009745806e-16,
+        "reverse_delta": 1.7866175782893499e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 1.1180339887499038e-23,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.0000000000000162,
+        "mass_at_s2": "1.28e-28",
+        "retention": 0.9998494093447343,
+        "polar": -9.912400264804295e-14,
+        "eigenphases": [
+          -9.832935146175705e-14,
+          9.832935146175705e-14
+        ],
+        "gauge_delta": 1.6973787869734454e-15,
+        "unitary_delta": 9.804136144768478e-16,
+        "reverse_delta": 6.955727796254913e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 3.535533905932766e-28,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.000000000000016,
+        "mass_at_s2": "1.28e-34",
+        "retention": 0.999849409347995,
+        "polar": -9.941405197493648e-14,
+        "eigenphases": [
+          -1.008275676439894e-13,
+          1.008275676439894e-13
+        ],
+        "gauge_delta": 3.6727647540299883e-16,
+        "unitary_delta": 1.2489045040462753e-15,
+        "reverse_delta": 1.2697207938932482e-15
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 1.1180339887498946e-32,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999994,
+        "mass_at_s2": "1.28e-40",
+        "retention": 0.9998494093480979,
+        "polar": 1.5945794302626917e-15,
+        "eigenphases": [
+          0.0,
+          0.0
+        ],
+        "gauge_delta": 1.6989621909577895e-15,
+        "unitary_delta": 4.1639241390388803e-17,
+        "reverse_delta": 1.0633045054516622e-15
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 3.5355339059327368e-37,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999996,
+        "mass_at_s2": "1.28e-46",
+        "retention": 0.999849409348101,
+        "polar": 2.3039052200815785e-15,
+        "eigenphases": [
+          0.0,
+          0.0
+        ],
+        "gauge_delta": 2.785096615904934e-17,
+        "unitary_delta": 1.5503564459241206e-15,
+        "reverse_delta": 5.967007256733179e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 1.1180339887498946e-41,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999996,
+        "mass_at_s2": "1.28e-52",
+        "retention": 0.999849409348101,
+        "polar": 3.2390043623045076e-15,
+        "eigenphases": [
+          -2.85167434977786e-15,
+          2.85167434977786e-15
+        ],
+        "gauge_delta": 1.4319103253676798e-15,
+        "unitary_delta": 1.2454345346077221e-15,
+        "reverse_delta": 1.224621249054696e-15
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 3.535533905932737e-46,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.9999999999999997,
+        "mass_at_s2": "1.28e-58",
+        "retention": 0.999849409348101,
+        "polar": 4.5156347908881685e-15,
+        "eigenphases": [
+          -1.5602485217764396e-15,
+          1.5602485217764396e-15
+        ],
+        "gauge_delta": 1.1678812154653993e-15,
+        "unitary_delta": 6.85172929163022e-16,
+        "reverse_delta": 8.499506293213345e-16
+      }
+    ]
+  },
+  {
+    "label": "KP 4 partner",
+    "case": "kp4_partner",
+    "order": 4,
+    "metric": 1,
+    "scale_exponent": 0.75,
+    "slope": 0.7500000000000008,
+    "fitted_prefactor": 1.5650845800733835,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 4.9492320039660246e-05,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.9999999999999625,
+        "mass_at_s2": "1.111111111111111e-25",
+        "retention": 0.9993977132026101,
+        "polar": 4.575155336833434e-13,
+        "eigenphases": [
+          -4.567968921856158e-13,
+          4.567968921856158e-13
+        ],
+        "gauge_delta": 2.616441922499947e-16,
+        "unitary_delta": 1.3950633191766418e-15,
+        "reverse_delta": 9.5728104485696e-16
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 2.783157683713758e-07,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000435,
+        "mass_at_s2": "1.111111111111111e-37",
+        "retention": 0.9993977280187983,
+        "polar": -2.705856992441953e-13,
+        "eigenphases": [
+          -2.7141614131292433e-13,
+          2.7141614131292433e-13
+        ],
+        "gauge_delta": 7.334946581485742e-16,
+        "unitary_delta": 9.710794201426569e-17,
+        "reverse_delta": 6.936783140046336e-16
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 1.5650845800732874e-09,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000004,
+        "mass_at_s2": "1.111111111111111e-49",
+        "retention": 0.9993977281021146,
+        "polar": -4.982891526863891e-15,
+        "eigenphases": [
+          -5.343506992931486e-15,
+          5.343506992931486e-15
+        ],
+        "gauge_delta": 6.444317658500787e-16,
+        "unitary_delta": 3.641539988576492e-16,
+        "reverse_delta": 1.2729004063209631e-15
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 8.801117367934008e-12,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.000000000000067,
+        "mass_at_s2": "1.111111111111111e-61",
+        "retention": 0.9993977281025824,
+        "polar": -4.1433795521676585e-13,
+        "eigenphases": [
+          -4.147791399839683e-13,
+          4.147791399839683e-13
+        ],
+        "gauge_delta": 3.0230572180289312e-15,
+        "unitary_delta": 4.085725920622226e-16,
+        "reverse_delta": 8.289553971634203e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 4.9492320038397664e-14,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000013,
+        "mass_at_s2": "1.111111111111111e-73",
+        "retention": 0.9993977281025849,
+        "polar": -3.9113422380135005e-15,
+        "eigenphases": [
+          -3.9736059261160735e-15,
+          3.9736059261160735e-15
+        ],
+        "gauge_delta": 7.518415820125156e-16,
+        "unitary_delta": 7.145326132980741e-16,
+        "reverse_delta": 3.6418743669949253e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 2.783157683713741e-16,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000013,
+        "mass_at_s2": "1.111111111111111e-85",
+        "retention": 0.9993977281025851,
+        "polar": -6.9323026330550545e-15,
+        "eigenphases": [
+          -7.844179409424592e-15,
+          7.844179409424592e-15
+        ],
+        "gauge_delta": 5.573246150063599e-16,
+        "unitary_delta": 7.353346659539829e-16,
+        "reverse_delta": 7.144918609283922e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 1.5650845800732747e-18,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.9999999999999354,
+        "mass_at_s2": "1.111111111111111e-97",
+        "retention": 0.9993977281025849,
+        "polar": 3.99374040644153e-13,
+        "eigenphases": [
+          -3.9973573834580074e-13,
+          3.9973573834580074e-13
+        ],
+        "gauge_delta": 5.234524740232527e-16,
+        "unitary_delta": 3.779973038881991e-16,
+        "reverse_delta": 2.1850096776114464e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 8.801117367933862e-21,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.999999999999935,
+        "mass_at_s2": "1.111111111111111e-109",
+        "retention": 0.9993977281025851,
+        "polar": 4.109619937345436e-13,
+        "eigenphases": [
+          -4.0889476316266084e-13,
+          4.0889476316266084e-13
+        ],
+        "gauge_delta": 1.3363362236650894e-15,
+        "unitary_delta": 9.74583349876658e-16,
+        "reverse_delta": 1.4289879015873482e-15
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 4.9492320038397255e-23,
+        "mesh_delta": 1.6431300764452317e-14,
+        "reference_mass": 1.9999999999999354,
+        "mass_at_s2": "1.111111111111111e-121",
+        "retention": 0.9993977281025846,
+        "polar": 4.0870678132908394e-13,
+        "eigenphases": [
+          -4.071739877778814e-13,
+          4.071739877778814e-13
+        ],
+        "gauge_delta": 2.6023990990634233e-15,
+        "unitary_delta": 5.967108494377655e-17,
+        "reverse_delta": 6.728637221673549e-16
+      }
+    ]
+  },
+  {
+    "label": "KdV 6 field",
+    "case": "kdv3",
+    "order": 1,
+    "metric": 1,
+    "scale_exponent": 3.0,
+    "slope": 3.0000000000000018,
+    "fitted_prefactor": 0.08333333333334798,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 8.333333333333396e-20,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.5000000000000038,
+        "mass_at_s2": "0.9999999999999931",
+        "retention": 0.9999623509195713,
+        "polar": 3.1415926535897705,
+        "eigenphases": [
+          -3.141592653589769,
+          3.141592653589769
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 8.333333333333396e-29,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.5000000000000038,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195711,
+        "polar": 3.1415926535897705,
+        "eigenphases": [
+          -3.141592653589769,
+          3.141592653589769
+        ],
+        "gauge_delta": 2.6645352591003757e-15,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 0.0
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 8.333333333333328e-38,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999967,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195709,
+        "polar": -3.1415926535897913,
+        "eigenphases": [
+          -3.1415926535897913,
+          3.1415926535897913
+        ],
+        "gauge_delta": 2.220446049250313e-15,
+        "unitary_delta": 4.440892098500624e-16,
+        "reverse_delta": 4.440892098500624e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 8.333333333333328e-47,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.4999999999999997,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195713,
+        "polar": -3.1415926535897896,
+        "eigenphases": [
+          -3.141592653589789,
+          3.141592653589789
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 2.220446049250313e-15,
+        "reverse_delta": 1.3322676295501878e-15
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 8.333333333333328e-56,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999967,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195709,
+        "polar": -3.14159265358979,
+        "eigenphases": [
+          -3.1415926535897913,
+          3.1415926535897913
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 0.0,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 8.333333333333328e-65,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.4999999999999997,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195709,
+        "polar": -3.1415926535897927,
+        "eigenphases": [
+          -3.1415926535897922,
+          3.1415926535897922
+        ],
+        "gauge_delta": 4.440892098500626e-16,
+        "unitary_delta": 1.7763568394002503e-15,
+        "reverse_delta": 0.0
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 8.333333333333328e-74,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999967,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195711,
+        "polar": -3.141592653589792,
+        "eigenphases": [
+          3.141592653589793,
+          3.141592653589793
+        ],
+        "gauge_delta": 4.440892098500626e-16,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 4.440892098500626e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 8.333333333333328e-83,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999967,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195713,
+        "polar": -3.1415926535897913,
+        "eigenphases": [
+          -3.141592653589791,
+          3.141592653589791
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 0.0,
+        "reverse_delta": 0.0
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 8.333333333333327e-92,
+        "mesh_delta": 0.0,
+        "reference_mass": 0.49999999999999967,
+        "mass_at_s2": "1.0",
+        "retention": 0.9999623509195711,
+        "polar": -3.1415926535897905,
+        "eigenphases": [
+          -3.1415926535897913,
+          3.1415926535897913
+        ],
+        "gauge_delta": 1.7763568394002503e-15,
+        "unitary_delta": 0.0,
+        "reverse_delta": 4.440892098500626e-16
+      }
+    ]
+  },
+  {
+    "label": "KP family 5",
+    "case": "exp5",
+    "order": 4,
+    "metric": 1,
+    "scale_exponent": 1.25,
+    "slope": 1.2499999999935165,
+    "fitted_prefactor": 2.213363838506877,
+    "rejected_brackets": [],
+    "rows": [
+      {
+        "log10_s": -6,
+        "physical_radius": 6.99772583658098e-08,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.9999999999999678,
+        "mass_at_s2": "6.944444444456944e-39",
+        "retention": 0.9993765446022543,
+        "polar": -4.152286050599031e-06,
+        "eigenphases": [
+          -4.152286049564372e-06,
+          4.152286049564372e-06
+        ],
+        "gauge_delta": 1.95484870424336e-15,
+        "unitary_delta": 3.919534849136132e-16,
+        "reverse_delta": 1.161982666933025e-15
+      },
+      {
+        "log10_s": -9,
+        "physical_radius": 1.244657277162865e-11,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.9999999999999964,
+        "mass_at_s2": "6.944444444444444e-57",
+        "retention": 0.9993933596339531,
+        "polar": -1.3197207202831042e-07,
+        "eigenphases": [
+          -1.3197207140991414e-07,
+          1.3197207140991414e-07
+        ],
+        "gauge_delta": 1.3801820069753179e-15,
+        "unitary_delta": 3.4682034017079265e-16,
+        "reverse_delta": 8.324257581997815e-16
+      },
+      {
+        "log10_s": -12,
+        "physical_radius": 2.213363351454876e-15,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.000000000000012,
+        "mass_at_s2": "6.944444444444444e-75",
+        "retention": 0.9993969324999771,
+        "polar": -4.174065514298485e-09,
+        "eigenphases": [
+          -4.17406653685484e-09,
+          4.17406653685484e-09
+        ],
+        "gauge_delta": 5.091828216525512e-17,
+        "unitary_delta": 1.8033236155837488e-16,
+        "reverse_delta": 2.0821864825439942e-17
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 3.935979315091706e-19,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.00000000000003,
+        "mass_at_s2": "6.944444444444444e-93",
+        "retention": 0.9993975860307704,
+        "polar": -1.3217502087977978e-10,
+        "eigenphases": [
+          -1.3217631155250909e-10,
+          1.3217631155250909e-10
+        ],
+        "gauge_delta": 1.437580776971495e-16,
+        "unitary_delta": 7.491803209397598e-16,
+        "reverse_delta": 5.271983381365921e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 6.999271021618149e-23,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000004,
+        "mass_at_s2": "6.944444444444444e-111",
+        "retention": 0.9993977028195565,
+        "polar": -4.169391363193931e-12,
+        "eigenphases": [
+          -4.169553321900322e-12,
+          4.169553321900322e-12
+        ],
+        "gauge_delta": 7.14781561822491e-16,
+        "unitary_delta": 4.863036626091537e-16,
+        "reverse_delta": 6.242497202175488e-17
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 1.2446659545682718e-26,
+        "mesh_delta": 0.0,
+        "reference_mass": 1.9999999999999494,
+        "mass_at_s2": "6.944444444444444e-129",
+        "retention": 0.9993977236059655,
+        "polar": 1.7827216206906724e-13,
+        "eigenphases": [
+          -1.7815151828105432e-13,
+          1.7815151828105432e-13
+        ],
+        "gauge_delta": 3.5013875523196064e-16,
+        "unitary_delta": 2.8094370141234216e-16,
+        "reverse_delta": 5.514686130334231e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 2.213363839400173e-30,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.000000000000064,
+        "mass_at_s2": "6.944444444444444e-147",
+        "retention": 0.9993977273029423,
+        "polar": -4.1170065439968843e-13,
+        "eigenphases": [
+          -4.1075455254150076e-13,
+          4.1075455254150076e-13
+        ],
+        "gauge_delta": 7.881042185999229e-16,
+        "unitary_delta": 7.796550279546713e-16,
+        "reverse_delta": 1.560812259618113e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 3.935979342530862e-34,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.0000000000000573,
+        "mass_at_s2": "6.944444444444444e-165",
+        "retention": 0.9993977279603864,
+        "polar": -3.5681283207886e-13,
+        "eigenphases": [
+          -3.573457764123641e-13,
+          3.573457764123641e-13
+        ],
+        "gauge_delta": 9.188859757340542e-16,
+        "unitary_delta": 4.612932890183835e-16,
+        "reverse_delta": 2.60138510997542e-16
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 6.999271023161168e-38,
+        "mesh_delta": 0.0,
+        "reference_mass": 2.000000000000003,
+        "mass_at_s2": "6.944444444444444e-183",
+        "retention": 0.9993977280772988,
+        "polar": -1.4570110418825686e-14,
+        "eigenphases": [
+          -1.425945229693712e-14,
+          1.425945229693712e-14
+        ],
+        "gauge_delta": 9.00099440776276e-16,
+        "unitary_delta": 4.855647884906234e-16,
+        "reverse_delta": 9.572894067375272e-16
+      }
+    ]
+  },
+  {
+    "label": "KP family 8",
+    "case": "exp8",
+    "order": 7,
+    "metric": 1,
+    "scale_exponent": 1.1428571428571428,
+    "slope": 1.1428571100297173,
+    "fitted_prefactor": 3.380008193810147,
+    "rejected_brackets": [
+      {
+        "log10_s": -6,
+        "cap": 1.25e-07,
+        "mass_at_cap": 6.408189055453978e-08
+      },
+      {
+        "log10_s": -9,
+        "cap": 1.25e-10,
+        "mass_at_cap": 0.0634784356482033
+      }
+    ],
+    "rows": [
+      {
+        "log10_s": -12,
+        "physical_radius": 6.525428212297656e-14,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.5000000000000364,
+        "mass_at_s2": "2.755731922398589e-151",
+        "retention": 0.9981274866182905,
+        "polar": 3.141582473881479,
+        "eigenphases": [
+          -3.1415824738814786,
+          3.1415824738814786
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -15,
+        "physical_radius": 2.432529891815115e-17,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.5000000000001554,
+        "mass_at_s2": "2.755731922398589e-187",
+        "retention": 0.9981432613837616,
+        "polar": 3.1415912349014716,
+        "eigenphases": [
+          -3.141591234901472,
+          3.141591234901472
+        ],
+        "gauge_delta": 0.0,
+        "unitary_delta": 1.3322676295501878e-15,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -18,
+        "physical_radius": 9.067542826872666e-21,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.5000000000000653,
+        "mass_at_s2": "2.755731922398589e-223",
+        "retention": 0.9981511248160018,
+        "polar": 3.141592456381737,
+        "eigenphases": [
+          -3.141592456381736,
+          3.141592456381736
+        ],
+        "gauge_delta": 2.220446049250313e-15,
+        "unitary_delta": 1.3322676295501878e-15,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -21,
+        "physical_radius": 3.3800146604446335e-24,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.4999999999999756,
+        "mass_at_s2": "2.755731922398589e-259",
+        "retention": 0.9981543305438806,
+        "polar": 3.1415926261864433,
+        "eigenphases": [
+          -3.141592626186443,
+          3.141592626186443
+        ],
+        "gauge_delta": 4.440892098500626e-16,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 4.440892098500626e-16
+      },
+      {
+        "log10_s": -24,
+        "physical_radius": 1.259932302348642e-27,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.4999999999998073,
+        "mass_at_s2": "2.755731922398589e-295",
+        "retention": 0.998155563555654,
+        "polar": 3.1415926497832642,
+        "eigenphases": [
+          -3.1415926497832634,
+          3.1415926497832634
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 8.881784197001252e-16,
+        "reverse_delta": 4.440892098500626e-16
+      },
+      {
+        "log10_s": -27,
+        "physical_radius": 4.696515821161233e-31,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.4999999999998193,
+        "mass_at_s2": "2.755731922398589e-331",
+        "retention": 0.9981560284525781,
+        "polar": 3.141592653061851,
+        "eigenphases": [
+          -3.14159265306185,
+          3.14159265306185
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 4.440892098500626e-16,
+        "reverse_delta": 8.881784197001252e-16
+      },
+      {
+        "log10_s": -30,
+        "physical_radius": 1.7506702925260778e-34,
+        "mesh_delta": 0.0,
+        "reference_mass": 3.5000000000001723,
+        "mass_at_s2": "2.755731922398589e-367",
+        "retention": 0.9981562024806018,
+        "polar": 3.141592653515207,
+        "eigenphases": [
+          -3.1415926535152074,
+          3.1415926535152074
+        ],
+        "gauge_delta": 8.881784197001252e-16,
+        "unitary_delta": 0.0,
+        "reverse_delta": 4.440892098500626e-16
+      }
+    ]
+  }
+]
