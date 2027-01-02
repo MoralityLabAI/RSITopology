@@ -1,6 +1,6 @@
 name = "singularity"
 version = "0.1.0"
-defaultTargets = ["Transport","Concentration","Hierarchy","Resolution","NoEscape","Descent","Sharp","Visibility","Certification","Compactification","Physical","Waves","OrbitDepth","KPFamilies","FixedKP","FixedGap"]
+defaultTargets = ["Transport","Concentration","Hierarchy","Resolution","NoEscape","Descent","Sharp","Visibility","Certification","Compactification","Physical","Waves","OrbitDepth","KPFamilies","FixedKP","FixedGap","OrbitRate","RateFan","SharpRate","KPResidues","KPJump","KPDepth","KPCovers","KPShear","KPThreshold"]
 
 [[require]]
 name = "mathlib"
@@ -54,3 +54,30 @@ name = "FixedKP"
 
 [[lean_lib]]
 name = "FixedGap"
+
+[[lean_lib]]
+name = "OrbitRate"
+
+[[lean_lib]]
+name = "RateFan"
+
+[[lean_lib]]
+name = "SharpRate"
+
+[[lean_lib]]
+name = "KPResidues"
+
+[[lean_lib]]
+name = "KPJump"
+
+[[lean_lib]]
+name = "KPDepth"
+
+[[lean_lib]]
+name = "KPCovers"
+
+[[lean_lib]]
+name = "KPShear"
+
+[[lean_lib]]
+name = "KPThreshold"

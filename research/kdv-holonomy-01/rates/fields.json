@@ -1,0 +1,236 @@
+[
+  {
+    "d": 7,
+    "orders": [
+      6,
+      2
+    ],
+    "square_root": "24*t*x + 6*t + x**4 + x**3",
+    "time_unit": "-1/6",
+    "center": "-z**3 + z**2 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      8,
+      3
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 8,
+    "orders": [
+      6,
+      3
+    ],
+    "square_root": "4*t - 3*x**5/5 - x**3/3",
+    "time_unit": "1/12",
+    "center": "36*z**5/25 - 3*z**3/5 + z",
+    "first_in_classes": [
+      3,
+      1,
+      5
+    ],
+    "degree": [
+      10,
+      8
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 9,
+    "orders": [
+      6,
+      4
+    ],
+    "square_root": "4*t - 3*x**5/5 - x**3/3",
+    "time_unit": "1/12",
+    "center": "36*z**5/25 - 3*z**3/5 + z",
+    "first_in_classes": [
+      3,
+      1,
+      5
+    ],
+    "degree": [
+      10,
+      8
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 10,
+    "orders": [
+      8,
+      3
+    ],
+    "square_root": "60*t*x**2 + 24*t*x + x**5 + x**4",
+    "time_unit": "-1/24",
+    "center": "-z**3/2 + z**2/2 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      10,
+      4
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 11,
+    "orders": [
+      8,
+      4
+    ],
+    "square_root": "6*t*x - 3*x**5/5 - x**4/2",
+    "time_unit": "1/12",
+    "center": "12*z**3/25 - 2*z**2/5 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      10,
+      8
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 12,
+    "orders": [
+      6,
+      7
+    ],
+    "square_root": "24*t*x + 6*t + x**4 + x**3",
+    "time_unit": "-1/6",
+    "center": "-z**3 + z**2 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      8,
+      10
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 13,
+    "orders": [
+      10,
+      4
+    ],
+    "square_root": "360*t**2 + 120*t*x**3 + 60*t*x**2 + x**6 + x**5",
+    "time_unit": "-1/60",
+    "center": "-27*z**3/100 + 3*z**2/10 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      12,
+      5
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 14,
+    "orders": [
+      6,
+      9
+    ],
+    "square_root": "24*t*x + 6*t + x**4 + x**3",
+    "time_unit": "-1/6",
+    "center": "-z**3 + z**2 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      8,
+      13
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  },
+  {
+    "d": 15,
+    "orders": [
+      6,
+      10
+    ],
+    "square_root": "24*t*x + 6*t + x**4 + x**3",
+    "time_unit": "-1/6",
+    "center": "-z**3 + z**2 + z",
+    "first_in_classes": [
+      3,
+      1,
+      2
+    ],
+    "degree": [
+      8,
+      14
+    ],
+    "residuals": {
+      "bilinear_half": 0,
+      "integrated_flow": 0,
+      "potential": 0,
+      "wave_y": 0,
+      "wave_t": 0
+    }
+  }
+]

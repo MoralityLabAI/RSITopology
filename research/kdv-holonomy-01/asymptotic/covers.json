@@ -1,0 +1,185 @@
+[
+  {
+    "rank": 3,
+    "n": 10,
+    "K": 23,
+    "d": 55,
+    "orbit": 11,
+    "orders": [
+      [
+        -8,
+        -10
+      ],
+      [
+        14,
+        23
+      ]
+    ],
+    "first_indices": [
+      11,
+      12,
+      13,
+      14,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "perturbation_order": "28",
+    "square_identity": true,
+    "squarefree_mod": 1000003
+  },
+  {
+    "rank": 3,
+    "n": 11,
+    "K": 47,
+    "d": 56,
+    "orbit": 11,
+    "orders": [
+      [
+        -8,
+        -10
+      ],
+      [
+        14,
+        24
+      ]
+    ],
+    "first_indices": [
+      11,
+      12,
+      13,
+      14,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "perturbation_order": "52",
+    "square_identity": true,
+    "squarefree_mod": 1000003
+  },
+  {
+    "rank": 3,
+    "n": 12,
+    "K": 97,
+    "d": 57,
+    "orbit": 11,
+    "orders": [
+      [
+        -8,
+        -10
+      ],
+      [
+        14,
+        25
+      ]
+    ],
+    "first_indices": [
+      11,
+      12,
+      13,
+      14,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "perturbation_order": "102",
+    "square_identity": true,
+    "squarefree_mod": 1000003
+  },
+  {
+    "rank": 4,
+    "n": 13,
+    "K": 61,
+    "d": 85,
+    "orbit": 17,
+    "orders": [
+      [
+        -14,
+        -19
+      ],
+      [
+        20,
+        32
+      ]
+    ],
+    "first_indices": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "perturbation_order": "68",
+    "square_identity": true,
+    "squarefree_mod": 1000003
+  },
+  {
+    "rank": 5,
+    "n": 16,
+    "K": 73,
+    "d": 115,
+    "orbit": 23,
+    "orders": [
+      [
+        -20,
+        -28
+      ],
+      [
+        26,
+        41
+      ]
+    ],
+    "first_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "perturbation_order": "82",
+    "square_identity": true,
+    "squarefree_mod": 1000003
+  }
+]

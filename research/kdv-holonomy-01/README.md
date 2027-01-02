@@ -12,6 +12,10 @@ The [KDV-HOLONOMY-04 Lean certificate](resolution/README.md) proves termination 
 
 [KDV-HOLONOMY-07](fixed/README.md) attains the optimal depth growth rate of two with one fixed rational KP field and wave at a fourfold hole. It also gives a fixed-field obstruction at other multiplicities under the stated hypotheses.
 
+[KDV-HOLONOMY-08](rates/README.md) gives a finite formula for a specified field and an exact series for the class coefficient. It computes sharp regular-arc values through fourteen, at seventeen and at twenty-one, and constructs fixed fields with arbitrarily large rates.
+
+[KDV-HOLONOMY-09](asymptotic/README.md) proves square-root growth on regular branches with one supported denominator increase and linear growth when repeated exceptional covers are admitted. The general regular growth rate remains open here.
+
 ## Verdict
 
 **The chosen projection has genuine curvature. The tested poles have trivial wave monodromy.** These statements coexist. The recorded geometric phase requires a specified auxiliary mode, a metric on its value and derivative, and a comparison of the resulting lines in a fixed ambient space. The calculation neither identifies an intrinsic phase of the KdV field nor establishes a transformer effect.
