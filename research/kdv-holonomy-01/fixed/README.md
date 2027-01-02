@@ -11,6 +11,8 @@ Here $H$ counts all Newton edges below the hole, including constant charts, and 
 
 [Construction and proof](WITNESS.md) · [Other multiplicities](GAP.md) · [Exact records](witness.json) · [Lean audit](lean.txt)
 
+[KDV-HOLONOMY-08](../rates/README.md) continues the fixed-field question with a sharper regular-arc estimate and a finite test of proposed lower bounds.
+
 ## The field and paths
 
 Put $p=x^2(1+x)+6t$, $D=p_x$, $A=p_{xx}$. Use

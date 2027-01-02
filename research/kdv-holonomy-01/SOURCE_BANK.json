@@ -1,11 +1,47 @@
 {
-  "schema": "kdv-holonomy-source-bank/v1",
-  "source_commit": "347914919fdb41df4728555ee88d570ddab860cc",
-  "source_outputs_tree": "8b0f8acd7045031010084d74a0d246ec85ca4a5d",
-  "source_tracked_blobs": 113,
+  "schema": "kdv-holonomy-source-bank/v2",
+  "phases_banked": "KDV-HOLONOMY-01..09",
+  "source_commit": "d88672a241106d5b515856e76b1c4ba6cd9addde",
+  "source_outputs_tree": "99f8ed9f0212ce65a72be868592c939233818657",
+  "source_tracked_blobs": 170,
   "source_blob_parity": "all exact",
-  "prior_rsit_commit": "61d2ba6f2c1382ef2d4ad764c0fc078974d21885",
+  "prior_rsit_commit": "637dde0f70b63aed1d76b7a91e52cc39b047f267",
+  "prior_source_commit": "347914919fdb41df4728555ee88d570ddab860cc",
+  "verification_boundary": {
+    "lean_version": "4.35.0",
+    "lean_audited_theorems_total": 134,
+    "lean_audited_theorems_new_in_09": 35,
+    "lean_audited_theorems_dependencies": 99,
+    "lean_modules_09": [
+      "KPJump",
+      "KPDepth",
+      "KPCovers",
+      "KPShear",
+      "KPThreshold"
+    ],
+    "lean_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "written_analytic_proofs_not_lean_derived": "Arbitrary-rank KP identities, passage to scaled limiting flags, sign/compound-matrix argument, analytic lifting, valuation, and interpolation estimates remain written mathematics distinct from the 134-theorem Lean audit.",
+    "open_problem_for_10": "Strictly successive supported denominator jumps on regular paths (not exceptional covers): whether multiple regular jumps can accumulate depth beyond sqrt(6d)+O(1) without entering the exceptional-cover class."
+  },
   "source_commits": [
+    "d88672a241106d5b515856e76b1c4ba6cd9addde Attain the regular split threshold in two KP families and strengthen the bound for successive jumps",
+    "652885c74af0dfcb41e190125ae687fa0e0f5828 Document KDV-HOLONOMY-09 bounds, verification and the open regular multi-jump case",
+    "2e22df16c293a6ad44558afab4fd455c1f341c95 Extend the sign test to cubic progressions and verify both bordered waves in three variables",
+    "bbe1b4afcb9386057159290d6fa2e48a9aea74f6 Bound supported descendants of rotating KP flags and exclude large quadratic splits",
+    "bc20674c2b97030643d6150288ad2fac5752d02d Raise the exceptional-cover lower bound to d/3 on an infinite progression",
+    "2f85f323817e0f9164bb1ea644f3364af6fd41e1 Prove one-jump obstruction and linear growth on exceptional KP covers with exact Laurent checks",
+    "382b1ee14b2a95d8934c2cf1c0ebae8e58c52d70 Certify the KP split bound, recursive depth hierarchy and cover-rate arithmetic in Lean",
+    "39f44d10a4b642c7df989828310556c10155f95d Derive sharp fixed-field rates, a finite degree cutoff and rational KP extremizers",
+    "f57b8d4cb049be310cd1c4b7beed43b480517bdc Verify fixed KP collision sheets, integral exponents and finite polynomial rate tests",
+    "6ffb654b7084ee5114a85f24b33c2cb434ddfa81 Certify finite-stage error and separation of bounded-denominator rates in Lean",
+    "5f915e10e97f273dbf5ea538d3cb9999e115b3d4 Extend the recursive bound to four-sheet splits and certify the residue obstruction arithmetic",
+    "86e92415359bf9aa403464e4f82d91b0b506e9ed Check arbitrary-rank KP residue coverage and multiplicity choices in Lean",
+    "eb14a8f376320952c6cae0f6d6b2af21215812a4 Prove the finite-profile rate criterion and triple budget arithmetic in Lean",
+    "92ea03f0431346ce5ecdc21bbc430a0b4a42ed10 Prove the KP orbit obstruction arithmetic, recursive rate bound and sharp ray estimates in Lean",
     "347914919fdb41df4728555ee88d570ddab860cc Document fixed-field attainment at four and the obstruction at other multiplicities",
     "135ba5837b5a77427e39acb9265664658078f2c7 Check fixed KP chart limits, growth ratio and conditional multiplicity gap in Lean",
     "fae6bc6fe399b2deb6e14a6acc18a92f24be264d Verify a fixed transverse KP wave and two conjugate extremal branches by exact arithmetic",
@@ -36,7 +72,5 @@
     "35d3675cf6f2448929665fa79d9149dcecf1f3d2 Bound mesh and rank errors and prove finite matrix transport lemmas in Lean",
     "a03e0491dea72ee32c1a87fa5ba601882725ec48 Measure wave and projected returns against pinned lineage and precision controls",
     "c9939b63ac08dd2c63df7920097b27439a6b9977 Derive rational KdV and KP divisors and verify auxiliary and field identities"
-  ],
-  "scope": "KDV-HOLONOMY-01 through 07; source-reported tests and Lean receipts retained; analytic proof boundaries preserved",
-  "independent_packaging_replay": "pending; source reports 46 tests and 93 Lean theorems"
+  ]
 }

@@ -1,19 +1,43 @@
 {
-  "schema": "kdv-holonomy-packaging-replay/v1",
-  "source_commit": "347914919fdb41df4728555ee88d570ddab860cc",
-  "published_source_commit": "b2bc6bfff489c2cb32d8029b6f3cef705a17e407",
-  "source_blobs": 113,
-  "matching_staged_blobs": 113,
+  "schema": "kdv-holonomy-packaging-replay/v2",
+  "phases_banked": "KDV-HOLONOMY-01..09",
+  "source_commit": "d88672a241106d5b515856e76b1c4ba6cd9addde",
+  "prior_rsit_commit": "637dde0f70b63aed1d76b7a91e52cc39b047f267",
+  "source_blobs": 170,
+  "matching_staged_blobs": 170,
   "python": "3.12.10",
-  "command": "python -B -m pytest -p no:cacheprovider -q",
   "threads": {
     "OMP_NUM_THREADS": 2,
     "OPENBLAS_NUM_THREADS": 2
   },
-  "test_exit_code": 0,
-  "passed": 46,
-  "failed": 0,
-  "wall_seconds": 124.47,
-  "scope": "CPU-only replay from isolated published copy. Existing dependencies available; pinned package versions and Lean build not independently replayed. The source Lean receipt reports 93 checked theorems with documented conditional/analytic scope.",
-  "date": "2027-01-01"
+  "focused_09_replay": {
+    "command": "python -B -m pytest -p no:cacheprovider -q asymptotic",
+    "exit_code": 0,
+    "passed": 14,
+    "failed": 0,
+    "wall_seconds": 45.16
+  },
+  "full_suite_replay": {
+    "command": "python -B -m pytest -p no:cacheprovider -q",
+    "exit_code": 0,
+    "passed": 83,
+    "failed": 0,
+    "wall_seconds": 554.45
+  },
+  "lean_receipt_summary": {
+    "receipt_path": "asymptotic/lean.txt",
+    "lean_version": "4.35.0",
+    "theorems_checked_total": 134,
+    "theorems_new_in_09": 35,
+    "theorems_dependencies": 99,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "replayed_during_packaging": false,
+    "distinct_from_written_analytic_proofs": true
+  },
+  "scope": "Independent CPU-only Python pytest replay from isolated banked RSITopology copy (0 MiB GPU VRAM). The Lean 4.35.0 receipt (asymptotic/lean.txt) audits 134 theorems (35 new + 99 dependencies, standard axioms only) and is kept strictly distinct from the written analytic KP lifting, limiting-flag, sign, valuation, and interpolation proofs.",
+  "date": "2027-01-02"
 }
